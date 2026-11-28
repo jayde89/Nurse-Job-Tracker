@@ -1,22 +1,23 @@
 # Staff RN openings within two hours of Oakland
 
-_Scanned 2026-11-28 12:01 UTC. 500 shown._
-_Sources: 27/29 ok_ — failed: US Dept of Veterans Affairs — not read this scan: Contra Costa County, County of Monterey, County of San Mateo, County of Santa Clara, County of Sonoma, Sacramento County
+_Scanned 2026-11-28 22:33 UTC. 507 shown._
+_Sources: 27/29 ok_ — failed: US Dept of Veterans Affairs — not read this scan: Contra Costa County, County of Sonoma, Sacramento County
 
-**48 you can apply to now** — Level I, new grad or residency, no
+**50 you can apply to now** — Level I, new grad or residency, no
 experience required, or basic experience that is not acute care, and not
 already in your pile. 34 more are reachable soon (6 to 12 months
-of general experience). 418 need acute experience or more years;
+of general experience). 423 need acute experience or more years;
 they are at the bottom, to watch, not to apply to.
 Nothing sent yet.
 
-## Worth applying to now — 48
+## Worth applying to now — 50
 
 Open to you today. Hospital roles come first; skilled nursing sits below
 them, and postings that state no requirement come last.
 
 | Drive | Role | Employer | Location | Requirements | Evidence |
 |---|---|---|---|---|---|
+| 30-60 | [Medical Surgical Nurse (Open & Promotional)](https://www.governmentjobs.com/careers/sanmateo/jobs/5504446/medical-surgical-nurse-open-promotional)<br>San Mateo Medical Center · $75.52–$89.24/hr | County of San Mateo | San Mateo | Level I / new grad | ...today! We are seeking qualified Registered Nurses, including experienced nurses and new graduates to work in our Medical-Surgical unit. We are curr |
 | 30-60 | [STAFF NURSE I](https://careers-ahmchealth.icims.com/jobs/28855/staff-nurse-i/job?in_iframe=1)<br>Seton Medical Center | Seton Medical Center (AHMC) | Daly City, CA | Level I / new grad | ...ional nursing. Baccalaureate degree in Nursing preferred. EXPERIENCE: Staff Nurse I– New grad or less than six months of experience as a Registered |
 | 30-60 | [STAFF NURSE I](https://careers-ahmchealth.icims.com/jobs/28006/staff-nurse-i/job?in_iframe=1)<br>Seton Medical Center | Seton Medical Center (AHMC) | Daly City, CA | Level I / new grad | STAFF NURSE I |
 | 30-60 | [STAFF NURSE I](https://careers-ahmchealth.icims.com/jobs/27348/staff-nurse-i/job?in_iframe=1)<br>Seton Medical Center | Seton Medical Center (AHMC) | Daly City, CA | Level I / new grad | STAFF NURSE I |
@@ -56,6 +57,7 @@ them, and postings that state no requirement come last.
 | <30 | [Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/Rossmoor-Post-Acute/Registered-Nurse--RN-_JR190983)<br>Rossmoor Post Acute · Skilled nursing · Full-time · Night | PACS Group | Walnut Creek | No experience required | Previous skilled nursing or post-acute experience preferred. |
 | <30 | [RN - SOUTH](https://pacs.wd108.myworkdayjobs.com/pacs/job/All-Saints-Maubert/RN---SOUTH_JR190118)<br>All Saints Maubert · Skilled nursing · Full-time | PACS Group | San Leandro | No experience required | Previous skilled nursing or subacute experience preferred. |
 | <30 | [Registered Nurse (RN) - PRN](https://pacs.wd108.myworkdayjobs.com/pacs/job/St-Francis-Healthcare-Center/Registered-Nurse--RN----PRN_JR187084)<br>St Francis Healthcare Center · Skilled nursing · Per diem · AM / PM / NOC · $50.00/hr | PACS Group | Hayward | No experience required | Experience in skilled nursing, post-acute care, or long-term care is preferred but not required. |
+| 30-60 | [Ambulatory Care Nurse (Bilingual Spanish/English Preferred) - Open & Promotional](https://www.governmentjobs.com/careers/sanmateo/jobs/3398393/ambulatory-care-nurse-bilingual-spanish-english-preferred-open-promotional)<br>San Mateo Medical Center · $59.49–$70.31/hr | County of San Mateo | San Mateo | Requirements unclear | The ideal candidate is a licensed Registered Nurse with at least one year of health care work experience preferred, ideally as a Registered Nurse (RN) |
 | 60-90 | [RN STAFF 1(ER - NOC)](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/208619)<br>Full-time · NOC · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
 | 60-90 | [RN STAFF 1(MED/SURG - NOC) ](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/216979)<br>Full-time · NOC · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
 | 60-90 | [Acute RN (On Call) - Mental Health 194](https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=052e5992-1db8-4722-865f-0e3a9a74813f)<br>Nursing · Behavioral health · On-call · $65.45–$80.85/hr | Telecare | Santa Cruz, CA | Requirements unclear | Must be at least 18 years of age. |
@@ -119,7 +121,7 @@ You reach a year in 2027, so they are close, but not today's list.
 | <30 | [NURSE PRACT 2](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11630) | UCSF Health | San Francisco, CA | Experience required, not acute | These NPs have less than six (6) months of experience as an NP. |
 | <30 | [NURSE PRACT PD](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9299)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of one (1) year of clinical experience as an NP in the same specialty and setting. |
 
-## Needs acute experience — 418
+## Needs acute experience — 423
 
 Acute or specialty-unit experience, a Level II or higher grade, or years
 of experience. Kept here so every posting is recorded, not to apply to.
@@ -134,6 +136,7 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 90-120 | [RN - PACU Part-time Day](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475166)<br>Part-time · Day | Providence | Santa Rosa, CA | Experience required, not acute | Institutes of Health Stroke Scale Certificate - NIH Stroke Scale Training Course within 90 days of hire: within 90 days of hire: 1 year of Nursing exp |
 | 30-60 | [RN Surgery](https://www.commonspirit.careers/job/redwood-city/rn-surgery/35300/103261584688)<br>Surgery · Per diem | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | and Minimum of one year of experience as a staff RN in an acute care hospital postanesthesia care department within the last 5 years required (for ext |
 | 30-60 | [RN Emergency](https://www.commonspirit.careers/job/redwood-city/rn-emergency/35300/103058424304)<br>Emergency Services · Full-time | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | Required: Minimum of one year Emergency or critical care experience and. |
+| 30-60 | [Perioperative Relief Nurse (Open)](https://www.governmentjobs.com/careers/sanmateo/jobs/5071603/perioperative-relief-nurse-open)<br>San Mateo Medical Center | County of San Mateo | San Mateo | Acute care required | The ideal candidate will possess the following: At least two years of experience in the Operating Room or PACU of an acute care hospital. |
 | 30-60 | [Clinical Nurse II - 0.9 - Nights - Patient Care Resources @ MV (CCU/PCU/Tele/Rapid Response)](https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---09---Nights---Patient-Care-Resources---MV--CCU-PCU-Tele-Rapid-Response-_R00018061)<br>Part-time · Nights · $93.87–$122.62/hr | El Camino Health | Mountain View, CA | Acute care required | Must have one (1) year recent Critical Care and Telemetry experience. |
 | 30-60 | [Clinical Nurse II - 0.9 - Nights - Critical Care Unit - CCU 3A @ MV](https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---09---Nights---Critical-Care-Unit---CCU-3A---MV_R00018167)<br>Part-time · Nights · $93.87–$122.62/hr | El Camino Health | Mountain View, CA | Level II role | Clinical Nurse II - 0.9 - Nights - Critical Care Unit - CCU 3A @ MV |
 | 30-60 | [Clinical Nurse II - 0.8 - Eves - Behavioral Health - Acute @ MV](https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---08---Eves---Behavioral-Health---Acute---MV_R00018189)<br>Part-time · $93.87–$122.62/hr | El Camino Health | Mountain View, CA | Level II role | Clinical Nurse II - 0.8 - Eves - Behavioral Health - Acute @ MV |
@@ -299,6 +302,8 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 90-120 | [Emergency RN](https://www.commonspirit.careers/job/folsom/emergency-rn/35300/103782020752)<br>Emergency Services · Full-time | CommonSpirit / Dignity Health | Folsom, CA | Acute care required | 1-3 years of emergency nursing or equivalent in an acute care setting as an RN. |
 | 90-120 | [Emergency RN](https://www.commonspirit.careers/job/folsom/emergency-rn/35300/103738804976)<br>Emergency Services · Full-time | CommonSpirit / Dignity Health | Folsom, CA | Acute care required | 1-3 years of emergency nursing or equivalent in an acute care setting as an RN. |
 | 90-120 | [Emergency RN](https://www.commonspirit.careers/job/folsom/emergency-rn/35300/103738804960)<br>Emergency Services · Full-time | CommonSpirit / Dignity Health | Folsom, CA | Acute care required | 1-3 years of emergency nursing or equivalent in an acute care setting as an RN. |
+| 90-120 | [PUBLIC HEALTH NURSE II](https://www.governmentjobs.com/careers/montereycounty/jobs/5032468/public-health-nurse-ii)<br>Health | County of Monterey | Salinas | Level II role | PUBLIC HEALTH NURSE II |
+| 90-120 | [PUBLIC HEALTH NURSE III](https://www.governmentjobs.com/careers/montereycounty/jobs/4991640/public-health-nurse-iii)<br>Health | County of Monterey | Salinas | Level II role | PUBLIC HEALTH NURSE III |
 | 90-120 | [Cardiac Services Cath Lab - Staff RN](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Cardiac-Services-Cath-Lab---Staff-RN_R6909)<br>Part-time · Days · $59.28–$71.14/hr | Marshall Medical Center | Placerville, CA | Acute care required | ·Minimum one year of experience in critical care, or the Emergency department. |
 | 90-120 | [Staff Nurse II -  Emergency](https://salinasvalleyhealth.wd5.myworkdayjobs.com/SalinasValleyHealth/job/Salinas-CA/Staff-Nurse-II----Emergency_SVH-103759)<br>Full-time · Day · $73.62–$89.49/hr | Salinas Valley Health | Salinas, CA | Level II role | Staff Nurse II -  Emergency |
 | 90-120 | [Staff Nurse II - Emergency](https://salinasvalleyhealth.wd5.myworkdayjobs.com/SalinasValleyHealth/job/Salinas-CA/Staff-Nurse-II---Emergency_SVH-103758)<br>Full-time · Day · $73.62–$89.49/hr | Salinas Valley Health | Salinas, CA | Level II role | Staff Nurse II - Emergency |
@@ -496,6 +501,8 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 60-90 | [Registered Nurse](https://pacs.wd108.myworkdayjobs.com/pacs/job/North-Pointe-Care-Center/Registered-Nursing_JR164288)<br>North Pointe Care Center · Skilled nursing | PACS Group | Sacramento | Experience required, not acute | 2 years or more experience preferably in a long-term care facility. |
 | 60-90 | [RN, Wound Care Nurse, WCC, Home Health](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/RN--Wound-Care-Nurse--WCC--Home-Health_R-141968)<br>Full-time · Days · $0.00–$0.00/hr | Sutter Health | Sacramento | Experience required, not acute | 5 years of recent relevant experience |
 | 60-90 | [Registered Nurse (RN) - Interventional Radiology](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2603007577)<br>Full-time | Tenet Health | Modesto, CA | Requirements unclear | Minimum Experience/Skills: 2 - 3 Years of experience. |
+| 90-120 | [Senior Clinic Nurse](https://www.governmentjobs.com/careers/montereycounty/jobs/5318045/senior-clinic-nurse)<br>Health | County of Monterey | Salinas | Experience required, not acute | Five years of experience as a registered nurse in a clinic setting, including experience and/or training in lead work or supervision. |
+| 90-120 | [SUPERVISING PUBLIC HEALTH NURSE](https://www.governmentjobs.com/careers/montereycounty/jobs/4612576/supervising-public-health-nurse)<br>Health · Full-time | County of Monterey | Salinas | Experience required, not acute | Two years of progressively responsible professional public health program experience which include lead-worker level responsibilities, and which provi |
 | 90-120 | [Full-time NOC Shift Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/The-Pines-at-Placerville-Healthcare-Center/Full-time-NOC-Shift-Registered-Nurse--RN-_JR187172)<br>The Pines at Placerville Healthcare Center · Skilled nursing · Full-time · NOC | PACS Group | Placerville | No experience required | Two or more years of nursing experience, preferably in skilled nursing or long-term care. Previous charge nurse, supervisory, or leadership experience |
 | 90-120 | [Full-time PM Shift Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/The-Pines-at-Placerville-Healthcare-Center/Full-time-PM-Shift-Registered-Nurse--RN-_JR187171)<br>The Pines at Placerville Healthcare Center · Skilled nursing · Full-time · PM | PACS Group | Placerville | No experience required | Two or more years of nursing experience, preferably in skilled nursing or long-term care. Previous charge nurse, supervisory, or leadership experience |
 | 90-120 | [Full-time AM Shift Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/The-Pines-at-Placerville-Healthcare-Center/Full-time-AM-Shift-Licensed-Vocational-Nurse--LVN-_JR187170)<br>The Pines at Placerville Healthcare Center · Skilled nursing · Full-time · AM | PACS Group | Placerville | No experience required | Two or more years of nursing experience, preferably in skilled nursing or long-term care. Previous charge nurse, supervisory, or leadership experience |
