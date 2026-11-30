@@ -1,12 +1,12 @@
 # Staff RN openings within two hours of Oakland
 
-_Scanned 2026-11-29 22:34 UTC. 516 shown._
-_Sources: 28/29 ok_ — failed: US Dept of Veterans Affairs
+_Scanned 2026-11-30 02:56 UTC. 515 shown._
+_Sources: 27/29 ok_ — failed: US Dept of Veterans Affairs — not read this scan: City of Berkeley, City of Oakland, County of Santa Clara, Marin County, Napa County, Solano County
 
 **53 you can apply to now** — Level I, new grad or residency, no
 experience required, or basic experience that is not acute care, and not
 already in your pile. 38 more are reachable soon (6 to 12 months
-of general experience). 425 need acute experience or more years;
+of general experience). 424 need acute experience or more years;
 they are at the bottom, to watch, not to apply to.
 Nothing sent yet.
 
@@ -78,9 +78,11 @@ posting, and they no longer appear in the other lists.
 
 _Nothing sent yet. Set Status to applied in applications.csv._
 
-## New since last scan — 0
+## New since last scan — 1
 
-_Nothing new this run._
+| Drive | Role | Employer | Location | Requirements | Evidence |
+|---|---|---|---|---|---|
+| 90-120 | [RN](https://www.commonspirit.careers/job/merced/rn/35300/103972413568)<br>Medical / Surgical / Telemetry · Full-time | CommonSpirit / Dignity Health | Merced, CA | Experience required, not acute | Advance Cardiac Life Support (ACLS) certificate or obtain one within 6 months of hire. |
 
 ## Reachable soon — 38
 
@@ -89,9 +91,9 @@ You reach a year in 2027, so they are close, but not today's list.
 
 | Drive | Role | Employer | Location | Requirements | Evidence |
 |---|---|---|---|---|---|
+| 90-120 | [RN](https://www.commonspirit.careers/job/merced/rn/35300/103972413568)<br>Medical / Surgical / Telemetry · Full-time | CommonSpirit / Dignity Health | Merced, CA | Experience required, not acute | Advance Cardiac Life Support (ACLS) certificate or obtain one within 6 months of hire. |
 | 30-60 | [RN Labor and Delivery EXPERIENCED](https://www.commonspirit.careers/job/redwood-city/rn-labor-and-delivery-experienced/35300/97928963264)<br>Labor And Delivery Services · Full-time | CommonSpirit / Dignity Health | Redwood City, CA | Experience required, not acute | Graduation from an accredited school of professional nursing, and One to two years clinical nursing experience, upon hire. |
 | 30-60 | [Registered Nurse (Public Health, Behav Health, CC Health Plan, Ambulatory, & Detention Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4994598/registered-nurse-public-health-behav-health-cc-health-plan-ambulatory-dete)<br>Health Services - Continuous | Contra Costa County | Martinez | Experience required, not acute | One (1) year of full time experience, or its equivalent, performing duties of a registered nurse in a hospital, medical facility or ambulatory care se |
-| 30-60 | [Mental Health Registered Nurse (CSU) (Temporary/Per Diem)](https://www.governmentjobs.com/careers/marincounty/jobs/5472541/mental-health-registered-nurse-csu-temporary-per-diem)<br>Health & Human Services · Temporary / Per diem | Marin County | San Rafael | Experience required, not acute | One year of professional nursing experience OR successful completion of a 6 month mental health preceptorship. |
 | 60-90 | [RN Emergency](https://www.commonspirit.careers/job/santa-cruz/rn-emergency/35300/103730233680)<br>Emergency Services · Per diem | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Nursing Diploma and At least one year of recent hospitalexperience., upon hire and. |
 | 60-90 | [RN Emergency](https://www.commonspirit.careers/job/santa-cruz/rn-emergency/35300/103730233648)<br>Emergency Services · Per diem | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Nursing Diploma and At least one year of recent hospitalexperience., upon hire and. |
 | 60-90 | [RN Labor and Delivery](https://www.commonspirit.careers/job/santa-cruz/rn-labor-and-delivery/35300/103048167936)<br>Labor And Delivery Services · Full-time | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Or nursing diploma Six months of recent L&D hospitalexperience, upon hire and. |
@@ -128,7 +130,7 @@ You reach a year in 2027, so they are close, but not today's list.
 | <30 | [NURSE PRACT 2](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11630) | UCSF Health | San Francisco, CA | Experience required, not acute | These NPs have less than six (6) months of experience as an NP. |
 | <30 | [NURSE PRACT PD](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9299)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of one (1) year of clinical experience as an NP in the same specialty and setting. |
 
-## Needs acute experience — 425
+## Needs acute experience — 424
 
 Acute or specialty-unit experience, a Level II or higher grade, or years
 of experience. Kept here so every posting is recorded, not to apply to.
@@ -476,8 +478,8 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [RN Admissions Planner (on call) - Mental Health 155](https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=c95a4a8e-e4bd-4c35-a092-afc7fb49d6a3)<br>Nursing · Behavioral health · On-call · $52.36–$64.68/hr | Telecare | Oakland, CA | Acute care required | Two (2) years of inpatient experience in the treatment of individuals with severe mental illness. |
 | <30 | [Registered Nurse- Outpatient Oncology](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11410) | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of (3) years of recent (within 1 year) RN medical oncology nursing experience. |
 | <30 | [Registered Nurse - Pediatric Infusion Center](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11929) | UCSF Health | San Francisco, CA | Experience required, not acute | Required Qualifications: Two (2) or more years of recent pediatric nursing experience with at least 1 year in oncology, or 2 years of other directly r |
-| <30 | [Registered Nurse - OR](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11004)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | 3-5 recent years Adult Operating Room (OR) RN clinical experience (required), with emphasis in General, Urology, GYN, endocrine, abdominal transplant  |
 | <30 | [Registered Nurse- Neurology Clinic](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8915)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Required qualifications: Two (2) or more years of recent Ambulatory RN experience back-office setting. |
+| <30 | [Registered Nurse - OR](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11004)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | 3-5 recent years Adult Operating Room (OR) RN clinical experience (required), with emphasis in General, Urology, GYN, endocrine, abdominal transplant  |
 | <30 | [Registered Nurse - Pediatric Critical Care Float Pool (BCH-Oakland)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11106) | UCSF Health | Oakland, CA | Acute care required | Required qualifications: At least 5 years of pediatric critical care (PICU) neonatal critical care will be considered (NICU) RN experience required. |
 | <30 | [Registered Nurse - Ophthalmology (FT, Day 8am-5pm)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11267)<br>Full-time | UCSF Health | San Francisco, CA | Acute care required | One year’s experience in providing acute symptom triage via telephone and/or EMR messages. |
 | <30 | [Registered Nurse-Outpatient Pulmonary](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11458) | UCSF Health | San Francisco, CA | Acute care required | Must have previous acute care experience. |
@@ -499,7 +501,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 30-60 | [Nurse (RN) - Clinical Practice and Operations, Clinical Operations, Full Time, Days](https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/Novato-CA/Nurse--RN----Clinical-Practice-and-Operations--Clinical-Operations--Full-Time--Days_JR102479)<br>Full-time · Days · $62.78–$78.47/hr | MarinHealth | Novato, CA | Experience required, not acute | Minimum of 3 years in a clinical nursing role; |
 | 30-60 | [Nurse (RN), Pediatrics, (San Rafael/Novato), Full-Time, Days](https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/San-Rafael-CA/Nurse--RN---Pediatrics---San-Rafael-Novato---Full-Time--Days_JR102279)<br>Full-time · Days · $58.68–$73.84/hr | MarinHealth | San Rafael, CA (+1 more) | Experience required, not acute | • Three to five years of practical RN experience; |
 | 30-60 | [RN](https://pacs.wd108.myworkdayjobs.com/pacs/job/Tiburon-Hills-Care-Center/RN_JR191101)<br>Skilled nursing · Full-time / Part-time · $55–$65/hr | PACS Group | Tiburon Hills Care Center | Requirements unclear | 2+ years of nursing experience (SNF preferred). |
-| 30-60 | [Public Health Nurse (Senior)](https://www.governmentjobs.com/careers/solanocounty/jobs/5302587/public-health-nurse-senior)<br>Health & Social Services Dept | Solano County | Fairfield | Experience required, not acute | Five (5) years public health and clinical nursing experience that demonstrates possession of and competency in requisite knowledge and abilities. |
 | 30-60 | [Registered Nurse (RN) - Employee Health](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2603023000)<br>Full-time · Days | Tenet Health | San Ramon, CA | Experience required, not acute | Minimum Experience/Skills: Minimum five (5) years recent RN experience. |
 | 60-90 | [RN Labor and Delivery Per Diem](https://www.commonspirit.careers/job/santa-cruz/rn-labor-and-delivery-per-diem/35300/103048168000)<br>Labor And Delivery Services · Per diem | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Or nursing diploma Two years recent L&D hospitalexperience., upon hire and. |
 | 60-90 | [RN Labor and Delivery Per Diem](https://www.commonspirit.careers/job/santa-cruz/rn-labor-and-delivery-per-diem/35300/103048167968)<br>Laboratory Services · Per diem | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Or nursing diploma Two years recent L&D hospitalexperience., upon hire and. |
