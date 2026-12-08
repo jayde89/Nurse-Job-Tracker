@@ -1,16 +1,16 @@
 # Staff RN openings within two hours of Oakland
 
-_Scanned 2026-12-08 07:24 UTC. 402 shown._
+_Scanned 2026-12-08 14:33 UTC. 399 shown._
 _Sources: 23/29 ok_ — failed: El Camino Health, John Muir Health, MarinHealth, Marshall Medical Center, Salinas Valley Health, US Dept of Veterans Affairs
 
-**52 you can apply to now** — Level I, new grad or residency, no
+**51 you can apply to now** — Level I, new grad or residency, no
 experience required, or basic experience that is not acute care, and not
-already in your pile. 32 more are reachable soon (6 to 12 months
-of general experience). 318 need acute experience or more years;
+already in your pile. 31 more are reachable soon (6 to 12 months
+of general experience). 317 need acute experience or more years;
 they are at the bottom, to watch, not to apply to.
 Nothing sent yet.
 
-## Worth applying to now — 52
+## Worth applying to now — 51
 
 Open to you today. Hospital roles come first; skilled nursing sits below
 them, and postings that state no requirement come last.
@@ -32,7 +32,6 @@ them, and postings that state no requirement come last.
 | 30-60 | [Registered Nurse](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/294975)<br>Long-term acute care · Full-time · $55.50–$73.39/hr | Kentfield Hospital (AAM) | Kentfield, CA 94904-1418 | No experience required | Previous acute care experience is strongly preferred. |
 | 30-60 | [Registered Nurse](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/335544)<br>Long-term acute care · Full-time · $55.50–$73.39/hr | Kentfield Hospital (AAM) | Kentfield, CA 94904-1418 | No experience required | Previous acute care experience is strongly preferred. |
 | 60-90 | [RN Med/Surg Acute 4 - Full Time, Day Shift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76390)<br>Full-time · Day | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
-| 60-90 | [RN Med/Surg Acute 3 - Full Time, Night Shift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76959)<br>Full-time · Night | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
 | 60-90 | [RN Surgery - Full-time, Dayshift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73978)<br>Full-time · Day | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
 | 60-90 | [RN Surgery - Full-time, Dayshift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74440)<br>Full-time · Day | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
 | 90-120 | [RN, Full Time, Night](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76068)<br>Full-time · Day | Adventist Health | Saint Helena, CA | No experience required | Acute care facility experience: Preferred. |
@@ -77,11 +76,14 @@ posting, and they no longer appear in the other lists.
 
 _Nothing sent yet. Set Status to applied in applications.csv._
 
-## New since last scan — 0
+## New since last scan — 2
 
-_Nothing new this run._
+| Drive | Role | Employer | Location | Requirements | Evidence |
+|---|---|---|---|---|---|
+| <30 | [Registered Nurse- Orthopaedic and ASC](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11321)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Recent 2+ years of orthopaedic OR experience. |
+| 60-90 | [Registered Nurse II, Inpatient Surgical](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Modesto/Registered-Nurse-II--Inpatient-Surgical_R-148644)<br>Full-time · Nights · $74.98–$104.96/hr | Sutter Health | Modesto | Level II role | Registered Nurse II, Inpatient Surgical |
 
-## Reachable soon — 32
+## Reachable soon — 31
 
 These ask for 6 to 12 months of general (not acute) nursing experience.
 You reach a year in 2027, so they are close, but not today's list.
@@ -118,10 +120,9 @@ You reach a year in 2027, so they are close, but not today's list.
 | <30 | [Registered Nurse [Experienced Nurses] (2320) - Citywide - H00083](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990015109716-registered-nurse-experienced-nurses-2320-citywide-h00083)<br>Public Health · Full-time | City & County of San Francisco | San Francisco | Experience required, not acute | At least one (1) year of experience working as a Registered Nurse. |
 | <30 | [NURSE PRACT PD](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9299)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of one (1) year of clinical experience as an NP in the same specialty and setting. |
 | <30 | [Registered Nurse-OBGYN-Fertility-Center for Reproductive Health (Care Team Nurses)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11774) | UCSF Health | San Francisco, CA | Experience required, not acute | At least one year of recent Reproductive Endocrine and Infertility nursing experience with patient case management and education. |
-| <30 | [Registered Nurse-OBGYN-Fertility-Center for Reproductive Health (Float)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12119) | UCSF Health | San Francisco, CA | Experience required, not acute | At least one year of recent Reproductive Endocrine and Infertility nursing experience with patient case management and education. |
 | <30 | [NURSE PRACT 2](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11630) | UCSF Health | San Francisco, CA | Experience required, not acute | These NPs have less than six (6) months of experience as an NP. |
 
-## Needs acute experience — 318
+## Needs acute experience — 317
 
 Acute or specialty-unit experience, a Level II or higher grade, or years
 of experience. Kept here so every posting is recorded, not to apply to.
@@ -131,6 +132,8 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 60-90 | [WOUND CARE REGISTERED NURSE](https://recruiting.paylocity.com/recruiting/jobs/Details/4465955)<br>Long-term acute care · $55.00–$65.00/hr | Central Valley Specialty Hospital | Modesto, CA | Experience required, not acute | Age specific experience and/or special training and/or expertise is not required to serve this population. |
 | 60-90 | [WOUND CARE NURSE](https://recruiting.paylocity.com/recruiting/jobs/Details/4465939)<br>Long-term acute care · $30.00–$35.00/hr | Central Valley Specialty Hospital | Modesto, CA | Experience required, not acute | Age specific experience and/or special training and/or expertise is not required to serve this population. |
 | 90-120 | [RN - PACU Part-time Day](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475166)<br>Part-time · Day | Providence | Santa Rosa, CA | Experience required, not acute | Institutes of Health Stroke Scale Certificate - NIH Stroke Scale Training Course within 90 days of hire: within 90 days of hire: 1 year of Nursing exp |
+| 60-90 | [Registered Nurse II, Inpatient Surgical](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Modesto/Registered-Nurse-II--Inpatient-Surgical_R-148644)<br>Full-time · Nights · $74.98–$104.96/hr | Sutter Health | Modesto | Level II role | Registered Nurse II, Inpatient Surgical |
+| <30 | [Registered Nurse- Orthopaedic and ASC](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11321)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Recent 2+ years of orthopaedic OR experience. |
 | 30-60 | [RN Cardiac Services](https://www.commonspirit.careers/job/redwood-city/rn-cardiac-services/35300/104190903632)<br>Cardiac Catheterization Services · Full-time | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | and Three years of recent ICU experience and extensive training in cardiac and balloon pump monitoring, upon hire and. |
 | 30-60 | [RN Cardiac Cath Services](https://www.commonspirit.careers/job/redwood-city/rn-cardiac-cath-services/35300/104190903584)<br>Cardiac Catheterization Services · Part-time | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | Two years of recent experience as a RN in a hospital setting. |
 | 30-60 | [RN Emergency Services](https://www.commonspirit.careers/job/redwood-city/rn-emergency-services/35300/104190903472)<br>Emergency Services · Full-time | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | Required: Minimum of one year Emergency or critical care experience and. |
@@ -374,7 +377,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [Staff Nurse II, House Float](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Castro-Valley/Staff-Nurse-II--House-Float_R-136586-1)<br>Part-time · Nights · $81.26–$109.95/hr | Sutter Health | Castro Valley | Level II role | Staff Nurse II, House Float |
 | <30 | [RN Admissions Planner (on call) - Mental Health 155](https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=c95a4a8e-e4bd-4c35-a092-afc7fb49d6a3)<br>Nursing · Behavioral health · On-call · $52.36–$64.68/hr | Telecare | Oakland, CA | Acute care required | Two (2) years of inpatient experience in the treatment of individuals with severe mental illness. |
 | <30 | [Registered Nurse- Neurology Clinic](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11464) | UCSF Health | San Francisco, CA | Experience required, not acute | Required qualifications: Two (2) or more years of recent Ambulatory RN experience back-office setting. |
-| <30 | [Registered Nurse - OR (MB, FT, 10 hr, day shift)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12295)<br>Full-time · Day | UCSF Health | San Francisco, CA | Experience required, not acute | 2-3 years recent Adult Operating Room (OR) RN clinical experience. |
 | <30 | [Registered Nurse - PACU (BCH - Oakland)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12525) | UCSF Health | Oakland, CA | Experience required, not acute | Required Qualifications: Two (2) years of recent PACU experience as a Registered Nurse. |
 | <30 | [Registered Nurse - OR](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11004)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | 3-5 recent years Adult Operating Room (OR) RN clinical experience (required), with emphasis in General, Urology, GYN, endocrine, abdominal transplant  |
 | <30 | [Registered Nurse - Neonatal/Pediatric Critical Care Transport Team](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11638) | UCSF Health | San Francisco, CA | Acute care required | Required Qualifications: Minimum of three (3) years of recent registered nurse experience in the following areas: neonatal critical transport and/or p |
@@ -389,7 +391,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [Registered Nurse- Radiation Oncology](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11895) | UCSF Health | San Francisco, CA | Acute care required | Required Qualifications: Minimum of 3 years of recent RN experience in acute care setting, in TCU or critical care within the last 3-5 years. |
 | <30 | [Registered Nurse - Acute Inpatient Rehab](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12086)<br>Full-time | UCSF Health | San Francisco, CA | Acute care required | Required Qualifications: Current direct-care RN experience in an acute inpatient rehabilitation setting OR previous direct-care RN experience in an ac |
 | <30 | [Registered Nurse - Pediatric ED (BCH-Oakland)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12273) | UCSF Health | Oakland, CA | Acute care required | Required Qualifications: Minimum two years of recent Registered Nurse clinical experience in a Pediatric Emergency Department. |
-| <30 | [Registered Nurse - IR (FT, 10hr, PCMB)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12299)<br>Full-time | UCSF Health | San Francisco, CA | Acute care required | 2 years experience in either IR, ICU, ED, PACU, or procedural area. |
 | <30 | [Registered Nurse - Hematology/Oncology/Blood and Marrow](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12445) | UCSF Health | San Francisco, CA | Acute care required | Minimum one year recent clinical RN experience in at least one of the following areas: Adult inpatient oncology. |
 | <30 | [Registered Nurse - Acute Med/Surg (Hyde Hospital)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12517)<br>Full-time | UCSF Health | San Francisco, CA | Acute care required | Required Qualifications: A minimum of one year of recent acute care experience as a Registered Nurse. |
 | <30 | [Registered Nurse - Pediatric Critical Care Float Pool (BCH-Oakland)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11106) | UCSF Health | Oakland, CA | Acute care required | Required qualifications: At least 5 years of pediatric critical care (PICU) neonatal critical care will be considered (NICU) RN experience required. |
@@ -415,7 +416,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 60-90 | [RN Hospice, Part Time, Nights](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/RN-Hospice--Part-Time--Nights_R-148271)<br>Part-time · Nights · $61.27–$82.33/hr | Sutter Health | Sacramento | Experience required, not acute | 2 years recent relevant experience |
 | 60-90 | [Registered Nurse GI Clinic](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Modesto/Registered-Nurse-GI-Clinic_R-147895)<br>Full-time · Days · $71.72–$100.40/hr | Sutter Health | Modesto (+1 more) | Experience required, not acute | 2 years recent relevant experience |
 | 60-90 | [RN, Wound Care Nurse, WCC, Home Health](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/RN--Wound-Care-Nurse--WCC--Home-Health_R-141968)<br>Full-time · Days · $0.00–$0.00/hr | Sutter Health | Sacramento | Experience required, not acute | 5 years of recent relevant experience |
-| 90-120 | [Senior Clinic Nurse](https://www.governmentjobs.com/careers/montereycounty/jobs/5318045/senior-clinic-nurse)<br>Health | County of Monterey | Salinas | Experience required, not acute | Five years of experience as a registered nurse in a clinic setting, including experience and/or training in lead work or supervision. |
 | 90-120 | [SUPERVISING PUBLIC HEALTH NURSE](https://www.governmentjobs.com/careers/montereycounty/jobs/4612576/supervising-public-health-nurse)<br>Health · Full-time | County of Monterey | Salinas | Experience required, not acute | Two years of progressively responsible professional public health program experience which include lead-worker level responsibilities, and which provi |
 | 90-120 | [On-Call Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/The-Pines-at-Placerville-Healthcare-Center/On-Call-Registered-Nurse--RN-_JR192623)<br>The Pines at Placerville Healthcare Center · Skilled nursing · On-call | PACS Group | Placerville | No experience required | Previous experience in skilled nursing, rehabilitation, long-term care, or post-acute care. Experience with PointClickCare (PCC). Two (2) or more year |
 | 90-120 | [Full-time NOC Shift Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/The-Pines-at-Placerville-Healthcare-Center/Full-time-NOC-Shift-Registered-Nurse--RN-_JR187172)<br>The Pines at Placerville Healthcare Center · Skilled nursing · Full-time · NOC | PACS Group | Placerville | No experience required | Two or more years of nursing experience, preferably in skilled nursing or long-term care. Previous charge nurse, supervisory, or leadership experience |
