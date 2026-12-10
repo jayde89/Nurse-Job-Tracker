@@ -1,16 +1,16 @@
 # Staff RN openings within two hours of Oakland
 
-_Scanned 2026-12-10 09:35 UTC. 338 shown._
-_Sources: 22/29 ok_ — failed: El Camino Health, John Muir Health, MarinHealth, Marshall Medical Center, Salinas Valley Health, US Dept of Veterans Affairs — not read this scan: City of Berkeley, City of Oakland, Contra Costa County, County of Monterey, County of San Mateo, County of Santa Clara, County of Sonoma, Marin County, Napa County, Sacramento County, Solano County
+_Scanned 2026-12-10 18:22 UTC. 347 shown._
+_Sources: 22/29 ok_ — failed: El Camino Health, John Muir Health, MarinHealth, Marshall Medical Center, Salinas Valley Health, US Dept of Veterans Affairs — not read this scan: City of Oakland, County of Monterey, County of San Mateo, County of Santa Clara, Sacramento County
 
-**45 you can apply to now** — Level I, new grad or residency, no
+**48 you can apply to now** — Level I, new grad or residency, no
 experience required, or basic experience that is not acute care, and not
-already in your pile. 18 more are reachable soon (6 to 12 months
-of general experience). 275 need acute experience or more years;
+already in your pile. 17 more are reachable soon (6 to 12 months
+of general experience). 282 need acute experience or more years;
 they are at the bottom, to watch, not to apply to.
 Nothing sent yet.
 
-## Worth applying to now — 45
+## Worth applying to now — 48
 
 Open to you today. Hospital roles come first; skilled nursing sits below
 them, and postings that state no requirement come last.
@@ -55,6 +55,9 @@ them, and postings that state no requirement come last.
 | <30 | [Registered Nurse (I)](https://pacs.wd108.myworkdayjobs.com/pacs/job/San-Francisco-Post-Acute/Registered-Nurse--I-_JR190408)<br>Skilled nursing · Part-time · NOC · $49.00–$50.00/hr | PACS Group | San Francisco Post Acute | Level I / new grad | ...d. Qualifications. Active and unrestricted California Registered Nurse (RN) license. New graduate RNs are welcome and encouraged to apply. Strong c |
 | <30 | [Registered Nurse (RN) - PRN](https://pacs.wd108.myworkdayjobs.com/pacs/job/St-Francis-Healthcare-Center/Registered-Nurse--RN----PRN_JR187084)<br>St Francis Healthcare Center · Skilled nursing · Per diem · AM / PM / NOC · $50.00/hr | PACS Group | Hayward | No experience required | Experience in skilled nursing, post-acute care, or long-term care is preferred but not required. |
 | <30 | [Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/Rossmoor-Post-Acute/Registered-Nurse--RN-_JR190983)<br>Rossmoor Post Acute · Skilled nursing · Full-time · Night | PACS Group | Walnut Creek | No experience required | Previous skilled nursing or post-acute experience preferred. |
+| 30-60 | [Registered Nurse (Labor & Delivery, Nursery, and Postpartum Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4996104/registered-nurse-labor-delivery-nursery-and-postpartum-assignments)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
+| 30-60 | [Registered Nurse (Public Health, Behav Health, CC Health Plan, Ambulatory, & Detention Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4994598/registered-nurse-public-health-behav-health-cc-health-plan-ambulatory-dete)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
+| 30-60 | [Public Health Nurse (Senior)](https://www.governmentjobs.com/careers/solanocounty/jobs/5302587/public-health-nurse-senior)<br>Health & Social Services Dept | Solano County | Fairfield | Requirements unclear |  |
 | 60-90 | [RN STAFF 1(ER - NOC)](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/208619)<br>Full-time · NOC · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
 | 60-90 | [RN STAFF 1(MED/SURG - NOC) ](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/216979)<br>Full-time · NOC · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
 | 60-90 | [Acute RN (On Call) - Mental Health 194](https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=052e5992-1db8-4722-865f-0e3a9a74813f)<br>Nursing · Behavioral health · On-call · $65.45–$80.85/hr | Telecare | Santa Cruz, CA | Requirements unclear | Must be at least 18 years of age. |
@@ -70,11 +73,18 @@ posting, and they no longer appear in the other lists.
 
 _Nothing sent yet. Set Status to applied in applications.csv._
 
-## New since last scan — 0
+## New since last scan — 6
 
-_Nothing new this run._
+| Drive | Role | Employer | Location | Requirements | Evidence |
+|---|---|---|---|---|---|
+| 30-60 | [RN, Day Shift, Per Diem](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76945)<br>Per diem · Day | Adventist Health | Vallejo, CA | Requirements unclear | For more than 30 years, Adventist Health Vallejo has been helping people of all ages reach their fullest potential. |
+| 60-90 | [Nurse Surgery](https://www.commonspirit.careers/job/woodland/nurse-surgery/35300/104426858416)<br>Surgery · Per diem | CommonSpirit / Dignity Health | Woodland, CA | Acute care required | One (1) year experience in acute care surgical service (OR) setting. |
+| 90-120 | [Nurse Bariatric Surgical Acute](https://www.commonspirit.careers/job/carmichael/nurse-bariatric-surgical-acute/35300/104432628384)<br>Ortho - Bariatric-Surgical · Full-time | CommonSpirit / Dignity Health | Carmichael, CA | Acute care required | Minimum One (1) year acute care RN experience. |
+| 90-120 | [Nurse Oncology](https://www.commonspirit.careers/job/carmichael/nurse-oncology/35300/104426855440)<br>Oncology · Full-time | CommonSpirit / Dignity Health | Carmichael, CA | Acute care required | One (1) year RN experience in an acute care hospital. |
+| 90-120 | [Ambulatory Service Nurse II, Gastroenterology](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Santa-Rosa/Ambulatory-Service-Nurse-II--Gastroenterology_R-149212)<br>Full-time · Day / Evening · $78.91–$110.47/hr | Sutter Health | Santa Rosa | Level II role | Ambulatory Service Nurse II, Gastroenterology |
+| 90-120 | [Ambulatory Services Nurse II, PreOp & PACU](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Roseville/Ambulatory-Services-Nurse-II--PreOp---PACU_R-149226)<br>Part-time · Varied · $71.73–$100.42/hr | Sutter Health | Roseville | Level II role | Ambulatory Services Nurse II, PreOp & PACU |
 
-## Reachable soon — 18
+## Reachable soon — 17
 
 These ask for 6 to 12 months of general (not acute) nursing experience.
 You reach a year in 2027, so they are close, but not today's list.
@@ -92,7 +102,6 @@ You reach a year in 2027, so they are close, but not today's list.
 | 60-90 | [RN Labor and Delivery](https://www.commonspirit.careers/job/santa-cruz/rn-labor-and-delivery/35300/103048168032)<br>Laboratory Services · Full-time | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Or nursing diploma Six months of recent L&D hospitalexperience, upon hire and. |
 | 60-90 | [RN - ICU - Part Time Night](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/461450)<br>Part-time | Providence | Napa, CA | Experience required, not acute | 1 year of Nursing experience. |
 | 60-90 | [RN - Surgery Gen PV - Full Time Day](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/468856)<br>Full-time · Day | Providence | Petaluma, CA | Experience required, not acute | 1 year of Nursing experience. |
-| 90-120 | [Internal Medicine RN](https://www.commonspirit.careers/job/folsom/internal-medicine-rn/35300/104091709376)<br>Internal Medicine · Full-time | CommonSpirit / Dignity Health | Folsom, CA | Experience required, not acute | One (1) year experience in an outpatient setting as a Registered Nurse. |
 | 90-120 | [RN - General Surgery Part-time Day](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/469923)<br>Part-time | Providence | Santa Rosa, CA | Experience required, not acute | 1 year of Nursing experience. |
 | 90-120 | [Registered Nurse (RN) – L&D](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2603024131)<br>Part-time · Nights | Tenet Health | Turlock, CA | Experience required, not acute | One year of Labor & Delivery experience required. |
 | 90-120 | [Registered Nurse (RN) – L&D](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2603026873)<br>Part-time · Nights | Tenet Health | Turlock, CA | Experience required, not acute | One year of Labor & Delivery experience required. |
@@ -100,7 +109,7 @@ You reach a year in 2027, so they are close, but not today's list.
 | <30 | [NURSE PRACT PD](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9299)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of one (1) year of clinical experience as an NP in the same specialty and setting. |
 | <30 | [NURSE PRACT 2](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11630) | UCSF Health | San Francisco, CA | Experience required, not acute | These NPs have less than six (6) months of experience as an NP. |
 
-## Needs acute experience — 275
+## Needs acute experience — 282
 
 Acute or specialty-unit experience, a Level II or higher grade, or years
 of experience. Kept here so every posting is recorded, not to apply to.
@@ -109,6 +118,11 @@ of experience. Kept here so every posting is recorded, not to apply to.
 |---|---|---|---|---|---|
 | 60-90 | [WOUND CARE REGISTERED NURSE](https://recruiting.paylocity.com/recruiting/jobs/Details/4465955)<br>Long-term acute care · $55.00–$65.00/hr | Central Valley Specialty Hospital | Modesto, CA | Experience required, not acute | Age specific experience and/or special training and/or expertise is not required to serve this population. |
 | 60-90 | [WOUND CARE NURSE](https://recruiting.paylocity.com/recruiting/jobs/Details/4465939)<br>Long-term acute care · $30.00–$35.00/hr | Central Valley Specialty Hospital | Modesto, CA | Experience required, not acute | Age specific experience and/or special training and/or expertise is not required to serve this population. |
+| 60-90 | [Nurse Surgery](https://www.commonspirit.careers/job/woodland/nurse-surgery/35300/104426858416)<br>Surgery · Per diem | CommonSpirit / Dignity Health | Woodland, CA | Acute care required | One (1) year experience in acute care surgical service (OR) setting. |
+| 90-120 | [Nurse Bariatric Surgical Acute](https://www.commonspirit.careers/job/carmichael/nurse-bariatric-surgical-acute/35300/104432628384)<br>Ortho - Bariatric-Surgical · Full-time | CommonSpirit / Dignity Health | Carmichael, CA | Acute care required | Minimum One (1) year acute care RN experience. |
+| 90-120 | [Nurse Oncology](https://www.commonspirit.careers/job/carmichael/nurse-oncology/35300/104426855440)<br>Oncology · Full-time | CommonSpirit / Dignity Health | Carmichael, CA | Acute care required | One (1) year RN experience in an acute care hospital. |
+| 90-120 | [Ambulatory Service Nurse II, Gastroenterology](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Santa-Rosa/Ambulatory-Service-Nurse-II--Gastroenterology_R-149212)<br>Full-time · Day / Evening · $78.91–$110.47/hr | Sutter Health | Santa Rosa | Level II role | Ambulatory Service Nurse II, Gastroenterology |
+| 90-120 | [Ambulatory Services Nurse II, PreOp & PACU](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Roseville/Ambulatory-Services-Nurse-II--PreOp---PACU_R-149226)<br>Part-time · Varied · $71.73–$100.42/hr | Sutter Health | Roseville | Level II role | Ambulatory Services Nurse II, PreOp & PACU |
 | 30-60 | [RN Cardiac Cath Services](https://www.commonspirit.careers/job/redwood-city/rn-cardiac-cath-services/35300/104190903424)<br>Cardiac Catheterization Services · Full-time | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | and Three years of recent ICU experience and extensive training in cardiac and balloon pump monitoring, upon hire and. |
 | 30-60 | [RN Surgery](https://www.commonspirit.careers/job/redwood-city/rn-surgery/35300/103261584688)<br>Surgery · Per diem | CommonSpirit / Dignity Health | Redwood City, CA | Acute care required | and Minimum of one year of experience as a staff RN in an acute care hospital postanesthesia care department within the last 5 years required (for ext |
 | 30-60 | [Clinical Nurse II - NBMC ICU (Full Time, Night)](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5831)<br>Full-time | NorthBay Health | Fairfield, CA | Level II role | Clinical Nurse II - NBMC ICU (Full Time, Night) |
@@ -134,7 +148,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 30-60 | [Staff Nurse II, ICU](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--ICU_R-143481-1)<br>Part-time · Nights · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant experience working in ICU |
 | 30-60 | [Transfer Nurse, Transfer Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Transfer-Nurse--Transfer-Center_R-146851)<br>Full-time · Nights · $86.60–$121.23/hr | Sutter Health | Novato (+1 more) | Acute care required | 5 years of recent relevant experience in critical care/Emergency Department; |
 | 30-60 | [Staff Nurse II, Emergency Dept](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--Emergency-Dept_R-144977-1)<br>Part-time · Evenings · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant experience working in emergency department |
-| 30-60 | [Staff Nurse II, Emergency Dept](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--Emergency-Dept_R-144979-1)<br>Part-time · Nights · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant experience working in emergency department |
 | 30-60 | [Staff Nurse II, Emergency Dept](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--Emergency-Dept_R-144980-1)<br>Part-time · Evenings · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant experience working in emergency department |
 | 30-60 | [Transfer Nurse, Transfer Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Transfer-Nurse--Transfer-Center_R-146847)<br>Full-time · Evenings · $86.60–$121.23/hr | Sutter Health | Novato (+1 more) | Acute care required | 5 years of recent relevant experience in critical care/Emergency Department; |
 | 30-60 | [Transfer Nurse, Transfer Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Transfer-Nurse--Transfer-Center_R-146849)<br>Full-time · Evenings · $86.60–$121.23/hr | Sutter Health | Novato (+1 more) | Acute care required | 5 years of recent relevant experience in critical care/Emergency Department; |
@@ -142,7 +155,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 30-60 | [Transfer Nurse, Transfer Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Novato/Transfer-Nurse--Transfer-Center_R-143534)<br>Part-time · Varied · $86.60–$121.23/hr | Sutter Health | Novato (+1 more) | Acute care required | 5 years of recent relevant experience in critical care/Emergency Department; |
 | 30-60 | [Staff Nurse II, Interventional Radiology](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--Interventional-Radiology_R-143637-1)<br>Full-time · Days · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant Cardiac Cath Lab or Critical Care experience |
 | 30-60 | [Registered Nurse, Birthing Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Tracy/Registered-Nurse--Birthing-Center_R-146017)<br>Part-time · Nights · $0.00–$0.00/hr | Sutter Health | Tracy | Acute care required | 6 months within specialty as bedside RN within the last two years required |
-| 30-60 | [Staff Nurse II, ICU](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--ICU_R-143450-1)<br>Part-time · Nights · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant experience working in ICU |
 | 30-60 | [Staff Nurse II, Emergency Dept](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Burlingame/Staff-Nurse-II--Emergency-Dept_R-143428-1)<br>Part-time · Nights · $86.59–$117.18/hr | Sutter Health | Burlingame | Acute care required | 2 years of recent relevant experience working in emergency department |
 | 30-60 | [Transfer Nurse, Transfer Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Transfer-Nurse--Transfer-Center_R-140596)<br>Part-time · Days · $86.60–$121.23/hr | Sutter Health | Novato (+1 more) | Acute care required | 5 years of recent relevant experience in critical care/Emergency Department; |
 | 30-60 | [Staff Nurse II, Med Surg](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Vallejo/Staff-Nurse-II--Med-Surg_R-145211)<br>Part-time · Nights · $78.47–$105.00/hr | Sutter Health | Vallejo | Level II role | Staff Nurse II, Med Surg |
@@ -205,7 +217,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 60-90 | [Registered Nurse II, NICU](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Modesto/Registered-Nurse-II--NICU_R-148505)<br>Part-time · Varied · $74.98–$104.96/hr | Sutter Health | Modesto | Level II role | Registered Nurse II, NICU |
 | 60-90 | [Registered Nurse II, Emergency](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Davis/Registered-Nurse-II--Emergency_R-146816-1)<br>Full-time · Varied · $78.31–$103.71/hr | Sutter Health | Davis | Level II role | Registered Nurse II, Emergency |
 | 60-90 | [Registered Nurse II, Infusion](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Sacramento/Registered-Nurse-II--Infusion_R-147240-1)<br>Full-time · Days · $82.48–$115.46/hr | Sutter Health | Sacramento | Level II role | Registered Nurse II, Infusion |
-| 60-90 | [Staff Nurse II, Perinatal](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Santa-Cruz/Staff-Nurse-II--Perinatal_R-146830-1)<br>Part-time · Nights · $126.50–$126.50/hr | Sutter Health | Santa Cruz | Level II role | Staff Nurse II, Perinatal |
 | 60-90 | [RN, Certified Wound Care Nurse III, WCC, Home Health](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Salida/RN--Certified-Wound-Care-Nurse-III--WCC--Home-Health_R-148235)<br>Full-time · Days · $0.00–$0.00/hr | Sutter Health | Salida | Level II role | RN, Certified Wound Care Nurse III, WCC, Home Health |
 | 60-90 | [Staff Nurse II, Birthing Center](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Davis/Staff-Nurse-II--Birthing-Center_R-138402)<br>Full-time · Nights · $78.31–$103.71/hr | Sutter Health | Davis | Level II role | Staff Nurse II, Birthing Center |
 | 60-90 | [Registered Nurse II, Labor and Delivery](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Modesto/Registered-Nurse-II--Labor-and-Delivery_R-143585-1)<br>Part-time · Nights · $74.98–$104.96/hr | Sutter Health | Modesto | Level II role | Registered Nurse II, Labor and Delivery |
@@ -319,6 +330,7 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [Staff Nurse II, House Float](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Castro-Valley/Staff-Nurse-II--House-Float_R-136586-1)<br>Part-time · Nights · $81.26–$109.95/hr | Sutter Health | Castro Valley | Level II role | Staff Nurse II, House Float |
 | <30 | [RN Admissions Planner (remote - on call) - Mental Health 155](https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=c95a4a8e-e4bd-4c35-a092-afc7fb49d6a3)<br>Nursing · Behavioral health · On-call · $52.36–$64.68/hr | Telecare | Oakland, CA | Acute care required | Two (2) years of inpatient experience in the treatment of individuals with severe mental illness. |
 | <30 | [Registered Nurse- Orthopaedic and ASC](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11321)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Recent 2+ years of orthopaedic OR experience. |
+| <30 | [Registered Nurse- Outpatient Oncology](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11410) | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of (3) years of recent (within 1 year) RN medical oncology nursing experience. |
 | <30 | [Registered Nurse - Pediatric Infusion Center](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12564) | UCSF Health | San Francisco, CA | Experience required, not acute | Required Qualifications: Two (2) or more years of recent pediatric nursing experience with at least 1 year in oncology, or 2 years of other directly r |
 | <30 | [Registered Nurse - PACU (BCH - Oakland)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12525) | UCSF Health | Oakland, CA | Experience required, not acute | Required Qualifications: Two (2) years of recent PACU experience as a Registered Nurse. |
 | <30 | [Registered Nurse- Neurology Clinic](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11464) | UCSF Health | San Francisco, CA | Experience required, not acute | Required qualifications: Two (2) or more years of recent Ambulatory RN experience back-office setting. |
@@ -338,8 +350,8 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [Registered Nurse- Radiation Oncology](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11895) | UCSF Health | San Francisco, CA | Acute care required | Required Qualifications: Minimum of 3 years of recent RN experience in acute care setting, in TCU or critical care within the last 3-5 years. |
 | <30 | [Registered Nurse -Nuclear Medicine (MI&T) Nurse - FT, 8hr day shift](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8983)<br>Full-time · Day | UCSF Health | San Francisco, CA | Acute care required | Recent five (5) years of experience as a clinical nurse in hospital setting . |
 | <30 | [Registered Nurse - IR (FT, 10hr day shift)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038)<br>Full-time · Day | UCSF Health | San Francisco, CA | Acute care required | 2 years experience in either IR, ICU, ED, PACU, or procedural area. |
-| <30 | [Registered Nurse - Pediatric Critical Care Float Pool (BCH-Oakland)](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11106) | UCSF Health | Oakland, CA | Acute care required | Required qualifications: At least 5 years of pediatric critical care (PICU) neonatal critical care will be considered (NICU) RN experience required. |
 | <30 | [Registered Nurse (RN) - Outpatient Pulmonary](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11458) | UCSF Health | San Francisco, CA | Acute care required | Must have previous acute care experience. |
+| 30-60 | [RN, Day Shift, Per Diem](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76945)<br>Per diem · Day | Adventist Health | Vallejo, CA | Requirements unclear | For more than 30 years, Adventist Health Vallejo has been helping people of all ages reach their fullest potential. |
 | 30-60 | [RN](https://pacs.wd108.myworkdayjobs.com/pacs/job/Tiburon-Hills-Care-Center/RN_JR191101)<br>Skilled nursing · Full-time / Part-time · $55–$65/hr | PACS Group | Tiburon Hills Care Center | Requirements unclear | 2+ years of nursing experience (SNF preferred). |
 | 60-90 | [RN (Hospice), Per Diem](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76650)<br>Per diem · Day | Adventist Health | Lodi, CA | Experience required, not acute | Five years' hospice nursing |
 | 60-90 | [RN Labor and Delivery Per Diem](https://www.commonspirit.careers/job/santa-cruz/rn-labor-and-delivery-per-diem/35300/103048167968)<br>Laboratory Services · Per diem | CommonSpirit / Dignity Health | Santa Cruz, CA | Experience required, not acute | Required: Associate Of Nursing Or nursing diploma Two years recent L&D hospitalexperience., upon hire and. |
@@ -367,6 +379,10 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [Registered Nurse - Womens Health - OB/GYN, MIGS and UROGYN](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12582)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Required Qualifications: Minimum recent 2 years of outpatient nursing experience in a Women’s Health Gynecology or Urogynecology / Urology. |
 | <30 | [Registered Nurse - Urology](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7992) | UCSF Health | San Francisco, CA | Experience required, not acute | Required Qualifications: Minimum of two years full-time RN experience. |
 | <30 | [NURSE SVC SUPV 2](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11930) | UCSF Health | San Francisco, CA | Experience required, not acute | Required Qualifications: 3-5 years of experience with patient care clinical standards and care delivery, systems, external regulations and internal po |
+| 30-60 | [Registered Nurse ( Emergency, Perianesthesia, GI Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4996127/registered-nurse-emergency-perianesthesia-gi-assignments)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
+| 30-60 | [Registered Nurse ( Inpatient Psych, Psych Emergency Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4996170/registered-nurse-inpatient-psych-psych-emergency-assignments)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
+| 30-60 | [Registered Nurse (Critical Care, Intermediate Care, Telemetry, Surgical, and Medical Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4971428/registered-nurse-critical-care-intermediate-care-telemetry-surgical-and-medi)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
+| 30-60 | [Registered Nurse (Operating Room Assignment)](https://www.governmentjobs.com/careers/contracosta/jobs/4996178/registered-nurse-operating-room-assignment)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
 | 30-60 | [Dialysis Registered Nurse ](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/310398)<br>Long-term acute care · Per diem · $61.41–$74.87/hr | Kentfield Hospital (AAM) | Kentfield, CA 94904-1418 | Level I / new grad | ...rience in Medical-Surgical nursing, critical care or dialysis preferred. Will except nurse residency program as experience. Must be able to accurat |
 | 60-90 | [RN Labor and Delivery Full-time, Night shift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/62271)<br>Full-time · Night | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
 | 60-90 | [RN - CV ICU, Full-time, Night Shift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73601)<br>Full-time · Night | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
@@ -387,8 +403,9 @@ of experience. Kept here so every posting is recorded, not to apply to.
 
 _Nothing closed out yet._
 
-## Location needs checking — 11
+## Location needs checking — 12
 
+- Ambulatory Services Nurse II — Sutter Health, 1801 Colorado Avenue Suite 140
 - Clinical Nurse II Oncology — Sutter Health, Solvang
 - Ambulatory Services Nurse II, PreOp & PACU — Sutter Health, 1635 Divisadero Street Suite 200
 - Clinic Nurse II, Dermatology — Sutter Health, Goleta
