@@ -6,7 +6,7 @@
   "error": "failed after 3 tries: https://jmh.wd5.myworkdayjobs.com/wday/cxs/jmh/JohnMuirHealthCareers/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
   "last_success": "2026-12-14T09:16:23+00:00",
   "covered": []
  },
@@ -15,10 +15,10 @@
   "adapter": "WorkdayCXS",
   "status": "ok",
   "error": null,
-  "listings": 1361,
+  "listings": 1360,
   "in_range": 149,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Sutter Health"
   ]
@@ -30,7 +30,7 @@
   "error": "failed after 3 tries: https://ech.wd5.myworkdayjobs.com/wday/cxs/ech/ech/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
   "last_success": "2026-12-15T11:46:42+00:00",
   "covered": []
  },
@@ -41,8 +41,8 @@
   "error": null,
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Alameda Health System"
   ]
@@ -54,8 +54,8 @@
   "error": null,
   "listings": 114,
   "in_range": 25,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "PACS Group"
   ]
@@ -67,8 +67,8 @@
   "error": null,
   "listings": 12,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Kindred / ScionHealth"
   ]
@@ -76,24 +76,26 @@
  "NeoGov:CA counties & cities (NEOGOV)": {
   "employer": "CA counties & cities (NEOGOV)",
   "adapter": "NeoGov",
-  "status": "ok",
+  "status": "degraded",
   "error": null,
-  "listings": 496,
-  "in_range": 22,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "listings": 353,
+  "in_range": 19,
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
-   "City of Berkeley",
-   "City of Oakland",
    "Contra Costa County",
    "County of Monterey",
    "County of San Mateo",
-   "County of Santa Clara",
    "County of Sonoma",
-   "Marin County",
-   "Napa County",
    "Sacramento County",
    "Solano County"
+  ],
+  "missed": [
+   "City of Berkeley",
+   "City of Oakland",
+   "County of Santa Clara",
+   "Marin County",
+   "Napa County"
   ]
  },
  "Jibe:Vibra Healthcare": {
@@ -103,8 +105,8 @@
   "error": null,
   "listings": 73,
   "in_range": 3,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Vibra Healthcare"
   ]
@@ -116,8 +118,8 @@
   "error": null,
   "listings": 194,
   "in_range": 2,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "City & County of San Francisco"
   ]
@@ -129,8 +131,8 @@
   "error": null,
   "listings": 34,
   "in_range": 10,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "St. Rose Hospital"
   ]
@@ -138,13 +140,15 @@
  "WorkdayCXS:MarinHealth": {
   "employer": "MarinHealth",
   "adapter": "WorkdayCXS",
-  "status": "failed",
-  "error": "failed after 3 tries: https://mymarinhealth.wd5.myworkdayjobs.com/wday/cxs/mymarinhealth/MHCareers/jobs (HTTP Error 429: Too Many Requests)",
-  "listings": 0,
-  "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T14:05:09+00:00",
-  "covered": []
+  "status": "ok",
+  "error": null,
+  "listings": 147,
+  "in_range": 33,
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
+  "covered": [
+   "MarinHealth"
+  ]
  },
  "WorkdayCXS:Salinas Valley Health": {
   "employer": "Salinas Valley Health",
@@ -153,7 +157,7 @@
   "error": "failed after 3 tries: https://salinasvalleyhealth.wd5.myworkdayjobs.com/wday/cxs/salinasvalleyhealth/SalinasValleyHealth/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
   "last_success": "2026-12-09T01:05:20+00:00",
   "covered": []
  },
@@ -162,10 +166,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 586,
+  "listings": 590,
   "in_range": 33,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "UCSF Health"
   ]
@@ -175,10 +179,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 190,
+  "listings": 189,
   "in_range": 9,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Tenet Health"
   ]
@@ -188,10 +192,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 514,
+  "listings": 515,
   "in_range": 7,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Providence"
   ]
@@ -201,10 +205,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 1011,
-  "in_range": 26,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "listings": 1023,
+  "in_range": 25,
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Adventist Health"
   ]
@@ -216,8 +220,8 @@
   "error": null,
   "listings": 103,
   "in_range": 8,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "NorthBay Health"
   ]
@@ -227,10 +231,10 @@
   "adapter": "Radancy",
   "status": "ok",
   "error": null,
-  "listings": 359,
-  "in_range": 33,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "listings": 364,
+  "in_range": 35,
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "CommonSpirit / Dignity Health"
   ]
@@ -242,8 +246,8 @@
   "error": null,
   "listings": 93,
   "in_range": 3,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "San Joaquin County"
   ]
@@ -255,8 +259,8 @@
   "error": null,
   "listings": 22,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Alameda County"
   ]
@@ -268,8 +272,8 @@
   "error": null,
   "listings": 26,
   "in_range": 1,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Sonoma Valley Hospital"
   ]
@@ -279,10 +283,10 @@
   "adapter": "UKGRecruiting",
   "status": "ok",
   "error": null,
-  "listings": 515,
+  "listings": 516,
   "in_range": 4,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Telecare"
   ]
@@ -290,23 +294,25 @@
  "WorkdayCXS:Marshall Medical Center": {
   "employer": "Marshall Medical Center",
   "adapter": "WorkdayCXS",
-  "status": "failed",
-  "error": "failed after 3 tries: https://marshallmedical.wd1.myworkdayjobs.com/wday/cxs/marshallmedical/MMC/jobs (HTTP Error 429: Too Many Requests)",
-  "listings": 0,
-  "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T09:23:29+00:00",
-  "covered": []
+  "status": "ok",
+  "error": null,
+  "listings": 49,
+  "in_range": 1,
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
+  "covered": [
+   "Marshall Medical Center"
+  ]
  },
  "ICIMS:Seton Medical Center (AHMC)": {
   "employer": "Seton Medical Center (AHMC)",
   "adapter": "ICIMS",
   "status": "ok",
   "error": null,
-  "listings": 437,
+  "listings": 442,
   "in_range": 22,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Seton Medical Center (AHMC)"
   ]
@@ -318,8 +324,8 @@
   "error": null,
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "La Cl\u00ednica de La Raza"
   ]
@@ -331,8 +337,8 @@
   "error": null,
   "listings": 20,
   "in_range": 2,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Sonoma Specialty Hospital"
   ]
@@ -344,8 +350,8 @@
   "error": null,
   "listings": 28,
   "in_range": 3,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Central Valley Specialty Hospital"
   ]
@@ -355,10 +361,10 @@
   "adapter": "Paycom",
   "status": "ok",
   "error": null,
-  "listings": 216,
+  "listings": 215,
   "in_range": 30,
-  "checked_at": "2026-12-16T22:27:06+00:00",
-  "last_success": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
+  "last_success": "2026-12-17T01:39:37+00:00",
   "covered": [
    "Kentfield Hospital (AAM)"
   ]
@@ -370,7 +376,7 @@
   "error": "USAJOBS_KEY not set \u2014 request one at https://developer.usajobs.gov/apirequest/ (adapter is untested)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-16T22:27:06+00:00",
+  "checked_at": "2026-12-17T01:39:37+00:00",
   "last_success": null,
   "covered": []
  }
