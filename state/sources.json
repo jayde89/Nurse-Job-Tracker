@@ -6,7 +6,7 @@
   "error": "failed after 3 tries: https://jmh.wd5.myworkdayjobs.com/wday/cxs/jmh/JohnMuirHealthCareers/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-14T09:16:23+00:00",
   "covered": []
  },
@@ -15,10 +15,10 @@
   "adapter": "WorkdayCXS",
   "status": "ok",
   "error": null,
-  "listings": 1379,
-  "in_range": 162,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "listings": 1391,
+  "in_range": 161,
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Sutter Health"
   ]
@@ -30,7 +30,7 @@
   "error": "failed after 3 tries: https://ech.wd5.myworkdayjobs.com/wday/cxs/ech/ech/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-15T11:46:42+00:00",
   "covered": []
  },
@@ -41,8 +41,8 @@
   "error": null,
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Alameda Health System"
   ]
@@ -52,10 +52,10 @@
   "adapter": "PACS",
   "status": "ok",
   "error": null,
-  "listings": 115,
-  "in_range": 28,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "listings": 118,
+  "in_range": 31,
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "PACS Group"
   ]
@@ -67,8 +67,8 @@
   "error": null,
   "listings": 12,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Kindred / ScionHealth"
   ]
@@ -80,8 +80,8 @@
   "error": null,
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [],
   "missed": [
    "City of Berkeley",
@@ -104,7 +104,7 @@
   "error": "failed after 3 tries: https://careers.vibrahealthcare.com/api/jobs?page=1&limit=100&state=California (<urlopen error timed out>)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-17T09:28:00+00:00",
   "covered": []
  },
@@ -113,10 +113,10 @@
   "adapter": "SmartRecruiters",
   "status": "ok",
   "error": null,
-  "listings": 182,
+  "listings": 187,
   "in_range": 2,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "City & County of San Francisco"
   ]
@@ -126,10 +126,10 @@
   "adapter": "SmartHires",
   "status": "ok",
   "error": null,
-  "listings": 34,
-  "in_range": 10,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "listings": 30,
+  "in_range": 6,
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "St. Rose Hospital"
   ]
@@ -141,7 +141,7 @@
   "error": "failed after 3 tries: https://mymarinhealth.wd5.myworkdayjobs.com/wday/cxs/mymarinhealth/MHCareers/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-17T01:39:37+00:00",
   "covered": []
  },
@@ -152,7 +152,7 @@
   "error": "failed after 3 tries: https://salinasvalleyhealth.wd5.myworkdayjobs.com/wday/cxs/salinasvalleyhealth/SalinasValleyHealth/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-09T01:05:20+00:00",
   "covered": []
  },
@@ -161,10 +161,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 577,
+  "listings": 575,
   "in_range": 30,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "UCSF Health"
   ]
@@ -174,10 +174,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 185,
+  "listings": 182,
   "in_range": 9,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Tenet Health"
   ]
@@ -187,10 +187,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 500,
+  "listings": 497,
   "in_range": 4,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Providence"
   ]
@@ -200,10 +200,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 1022,
+  "listings": 1000,
   "in_range": 25,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Adventist Health"
   ]
@@ -213,10 +213,10 @@
   "adapter": "OracleORC",
   "status": "ok",
   "error": null,
-  "listings": 108,
-  "in_range": 7,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "listings": 103,
+  "in_range": 3,
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "NorthBay Health"
   ]
@@ -226,10 +226,10 @@
   "adapter": "Radancy",
   "status": "ok",
   "error": null,
-  "listings": 357,
+  "listings": 345,
   "in_range": 32,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "CommonSpirit / Dignity Health"
   ]
@@ -239,10 +239,10 @@
   "adapter": "JobAps",
   "status": "ok",
   "error": null,
-  "listings": 95,
+  "listings": 97,
   "in_range": 3,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "San Joaquin County"
   ]
@@ -252,10 +252,10 @@
   "adapter": "JobAps",
   "status": "ok",
   "error": null,
-  "listings": 23,
+  "listings": 25,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Alameda County"
   ]
@@ -267,7 +267,7 @@
   "error": "failed after 3 tries: https://careers-svh.icims.com/jobs/search?ss=1&searchRelation=keyword_all&in_iframe=1 (HTTP Error 504: Gateway Time-out)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-17T09:28:00+00:00",
   "covered": []
  },
@@ -276,10 +276,10 @@
   "adapter": "UKGRecruiting",
   "status": "ok",
   "error": null,
-  "listings": 523,
+  "listings": 533,
   "in_range": 4,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Telecare"
   ]
@@ -291,7 +291,7 @@
   "error": "failed after 3 tries: https://marshallmedical.wd1.myworkdayjobs.com/wday/cxs/marshallmedical/MMC/jobs (HTTP Error 429: Too Many Requests)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-17T01:39:37+00:00",
   "covered": []
  },
@@ -302,7 +302,7 @@
   "error": "failed after 3 tries: https://careers-ahmchealth.icims.com/jobs/search?ss=1&searchRelation=keyword_all&in_iframe=1 (HTTP Error 504: Gateway Time-out)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": "2026-12-17T09:28:00+00:00",
   "covered": []
  },
@@ -313,8 +313,8 @@
   "error": null,
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "La Cl\u00ednica de La Raza"
   ]
@@ -322,34 +322,38 @@
  "Paylocity:Sonoma Specialty Hospital": {
   "employer": "Sonoma Specialty Hospital",
   "adapter": "Paylocity",
-  "status": "failed",
-  "error": "failed after 3 tries: https://recruiting.paylocity.com/recruiting/jobs/All/f9f0eb86-623d-4599-9b60-261f34f2735f/Sonoma-Specialty-Hospital (HTTP Error 500: Internal Server Error)",
-  "listings": 0,
-  "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T00:03:19+00:00",
-  "covered": []
+  "status": "ok",
+  "error": null,
+  "listings": 19,
+  "in_range": 2,
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
+  "covered": [
+   "Sonoma Specialty Hospital"
+  ]
  },
  "Paylocity:Central Valley Specialty Hospital": {
   "employer": "Central Valley Specialty Hospital",
   "adapter": "Paylocity",
-  "status": "failed",
-  "error": "failed after 3 tries: https://recruiting.paylocity.com/recruiting/jobs/All/59573989-59eb-4885-ac33-ae95e3c92fb2/Central-Valley-Special (HTTP Error 500: Internal Server Error)",
-  "listings": 0,
-  "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T00:03:19+00:00",
-  "covered": []
+  "status": "ok",
+  "error": null,
+  "listings": 27,
+  "in_range": 3,
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
+  "covered": [
+   "Central Valley Specialty Hospital"
+  ]
  },
  "Paycom:Kentfield Hospital (AAM)": {
   "employer": "Kentfield Hospital (AAM)",
   "adapter": "Paycom",
   "status": "ok",
   "error": null,
-  "listings": 221,
+  "listings": 224,
   "in_range": 30,
-  "checked_at": "2026-12-18T09:18:19+00:00",
-  "last_success": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
+  "last_success": "2026-12-19T00:00:16+00:00",
   "covered": [
    "Kentfield Hospital (AAM)"
   ]
@@ -361,7 +365,7 @@
   "error": "USAJOBS_KEY not set \u2014 request one at https://developer.usajobs.gov/apirequest/ (adapter is untested)",
   "listings": 0,
   "in_range": 0,
-  "checked_at": "2026-12-18T09:18:19+00:00",
+  "checked_at": "2026-12-19T00:00:16+00:00",
   "last_success": null,
   "covered": []
  }
