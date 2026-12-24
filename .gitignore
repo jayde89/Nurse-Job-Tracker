@@ -7,4 +7,5 @@ needs_review.jsonl
 
 # Written by notify.py each run, consumed by the workflow, never committed.
 state/alert.md
+state/alert_comment.txt
 state/alert_title.txt
