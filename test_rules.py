@@ -2737,6 +2737,44 @@ check("the moved groups have headings",
 check("the moved groups are ranked as not eligible",
       (RK.confidence("D_unit"), RK.confidence("G_no_newgrads")), ("no", "no"))
 
+# ── the alert email's comment body ───────────────────────────────────
+# GitHub's "assigned" notification email is a stub — "Assigned #166 to
+# @jayde89" and a link, none of the issue body — so the jobs reach the
+# inbox only through a comment posted on the issue, whose text IS in the
+# email. That comment has to carry each job as plain lines: readable raw
+# on a phone, not a markdown table that only renders on GitHub.
+import notify as NT
+
+_cb_rows = [
+    {"Title": "Clinical Nurse I - Unclassified - Specialty Training Programs",
+     "Employer": "County of Santa Clara", "Location": "San Jose",
+     "Drive time": "60-90",
+     "Details": "Santa Clara Valley Health Care - Valley Medical Center",
+     "Requirement evidence": "New grads welcome to apply.",
+     "URL": "https://example.org/jobs/5581811"},
+    {"Title": "RN STAFF 1(ER - NOC)", "Employer": "Dameron Hospital (AAM)",
+     "Location": "Stockton", "Drive time": "60-90", "Details": "",
+     "Requirement evidence": "RN STAFF 1(ER - NOC)",
+     "URL": "https://example.org/jobs/216960"},
+]
+_cb = NT.comment_body(_cb_rows, "jayde89/Nurse-Job-Tracker")
+check("the alert comment names every job and links it",
+      _cb.count("example.org/jobs/"), 2)
+check("the alert comment carries the count, employer and commute",
+      ("2 new RN postings" in _cb, "County of Santa Clara" in _cb,
+       "60-90 min drive" in _cb), (True, True, True))
+check("the alert comment is plain lines, not a markdown table",
+      "|" in _cb, False)
+check("the alert comment keeps a real requirement sentence",
+      "Why: New grads welcome to apply." in _cb, True)
+check("the alert comment drops evidence that only echoes the title",
+      "Why: RN STAFF 1" in _cb, False)
+check("the alert comment links the full list",
+      "github.com/jayde89/Nurse-Job-Tracker/blob/main/DIGEST.md" in _cb, True)
+check("a one-job alert comment says 'posting', not 'postings'",
+      NT.comment_body(_cb_rows[:1], "jayde89/Nurse-Job-Tracker")
+      .startswith("1 new RN posting you can apply to today."), True)
+
 if __name__ == "__main__":
     failed = [(n, d) for n, ok, d in CASES if not ok]
     for name, ok, detail in CASES:

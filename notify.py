@@ -11,6 +11,12 @@ Writes state/alert.md and exits 0 when there is something to send.
 Writes nothing and exits 0 when there isn't. Never fails the scan: a
 broken notifier must not cost you the scan results.
 
+Also writes state/alert_comment.txt: the same alert as plain lines, meant
+to be posted as a COMMENT on the issue. GitHub's "assigned" notification
+email carries only "Assigned #N to @you" and a link — the issue body never
+reaches the inbox — while a comment's text does. Without the comment the
+email says "1 new RN posting" and names none of them.
+
 Run after run_scan.py, which is what sets First seen / Last seen.
 """
 
@@ -23,6 +29,7 @@ import run_scan as R
 
 LEDGER = "applications.csv"
 ALERT = os.path.join("state", "alert.md")
+ALERT_COMMENT = os.path.join("state", "alert_comment.txt")
 TITLE = os.path.join("state", "alert_title.txt")
 
 # "You can apply to this today" is the phone page's rule, read from the
@@ -107,6 +114,34 @@ def body(rows, repo):
     return "\n".join(lines)
 
 
+def comment_body(rows, repo):
+    """Plain lines, not a markdown table.
+
+    This is what lands in the inbox, so it has to be readable as raw text
+    on a phone: one numbered job per block, the link on its own line, no
+    pipe characters to parse, and no markdown that only renders on GitHub.
+    """
+    lines = [f"{len(rows)} new RN posting{'s' if len(rows) != 1 else ''} "
+             f"you can apply to today.", ""]
+    for n, r in enumerate(rows, 1):
+        title = " ".join((r.get("Title") or "").split())
+        bits = [r.get("Details") or "", r.get("Employer") or "",
+                r.get("Location") or ""]
+        where = " · ".join(b for b in bits if b)
+        drive = r.get("Drive time") or "?"
+        lines.append(f"{n}. {title}")
+        if where:
+            lines.append(f"   {where}")
+        lines.append(f"   {drive} min drive")
+        ev = " ".join((r.get("Requirement evidence") or "").split())
+        if ev and ev.lower() not in title.lower():
+            lines.append(f"   Why: {ev[:180]}")
+        lines.append(f"   {r.get('URL') or ''}")
+        lines.append("")
+    lines += [f"Full list: https://github.com/{repo}/blob/main/DIGEST.md"]
+    return "\n".join(lines)
+
+
 def main():
     try:
         with open(LEDGER, newline="") as f:
@@ -124,6 +159,8 @@ def main():
     repo = os.environ.get("GITHUB_REPOSITORY", "jayde89/Nurse-Job-Tracker")
     with open(ALERT, "w") as f:
         f.write(body(hits, repo))
+    with open(ALERT_COMMENT, "w") as f:
+        f.write(comment_body(hits, repo))
     # The subject line. Lead with the count and the nearest drive time,
     # because that is all you see on a phone's lock screen.
     nearest = hits[0].get("Drive time") or "?"

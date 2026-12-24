@@ -124,10 +124,14 @@ jobs:
         run: |
           python3 notify.py
           if [ -f state/alert.md ]; then
-            gh issue create \
+            url=$(gh issue create \
               --title "$(cat state/alert_title.txt)" \
               --body-file state/alert.md \
-              --assignee "${{ github.repository_owner }}"
+              --assignee "${{ github.repository_owner }}")
+            # The "assigned" email is a stub: "Assigned #N to @you" and a
+            # link, with none of the issue body. A comment's text IS in
+            # the email, so the jobs reach the inbox only through this.
+            gh issue comment "$url" --body-file state/alert_comment.txt
           fi
 
 # Runtime is roughly 8-10 minutes, dominated by the 1-second politeness
