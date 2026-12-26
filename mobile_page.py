@@ -143,6 +143,14 @@ _WORD_RE = re.compile(
     r"|(?:\+|or more|plus)\s*)?"
     r"(year|yr|month|mo)", re.I)
 
+# Sutter writes the tenure without the word "years": "TYPICAL EXPERIENCE:
+# 2 recent relevant experience". Every other Sutter posting says "2 years of
+# recent relevant experience" and lands in F_tenure; this one parsed as no
+# requirement at all and was offered as apply-now (2026-12-26). The number
+# is the years either way.
+_BARE_RELEVANT = re.compile(
+    r"\b(\d+|" + _NUM_WORD + r")\s+(?:recent\s+)?relevant\s+experience\b", re.I)
+
 
 def required_months(evidence: str) -> int | None:
     """
@@ -171,6 +179,11 @@ def required_months(evidence: str) -> int | None:
     for m in _WORD_RE.finditer(text):
         n = _WORD_YEARS[m.group(1).lower()]
         found.append(n if m.group(2).lower().startswith("mo") else n * 12)
+    for m in _BARE_RELEVANT.finditer(text):
+        raw = m.group(1).lower()
+        n = int(raw) if raw.isdigit() else _WORD_YEARS.get(raw, 0)
+        if n:
+            found.append(n * 12)
     # The smallest number wins: a posting saying "1 year required, 3
     # preferred" is open to him at one year, and reading the larger figure
     # would hide a job he can take.
@@ -713,6 +726,10 @@ def _card(j: dict, pinned: bool = False) -> str:
     elig = {"now": "1", "soon": "s"}.get(group_for(j["tier"]), "0")
     blob = f"{j['title']} {j['employer']} {j['location']} {j.get('key','')}".lower()
     badge = '<span class="v">VERIFIED</span>' if j["tier"] == "A_open" else ""
+    # A row carried forward from a source this scan could not read: say so,
+    # with the date it was last confirmed, so it is not mistaken for fresh.
+    if j.get("stale"):
+        badge += f'<span class="v">LAST SEEN {esc(str(j["stale"]))}</span>'
     new = is_new(j)
     if new:
         badge += '<span class="n">NEW</span>'
