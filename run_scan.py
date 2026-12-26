@@ -247,6 +247,33 @@ BUCKET_LABEL = {
     "ACUTE_REQUIRED": "Acute care required",
     "LEVEL_II_TITLE": "Level II role",
 }
+LABEL_BUCKET = {v: k for k, v in BUCKET_LABEL.items()}
+
+
+def posting_from_ledger(row: dict):
+    """
+    An open ledger row as a Posting, for an employer this scan could not
+    read. Only for display: it is never written back, never marked new, and
+    never counted as seen.
+    """
+    key = row.get("Key") or ""
+    employer, _, req = key.partition("::")
+    p = adapters.Posting(employer=row.get("Employer") or employer,
+                         req_id=req or key,
+                         title=row.get("Title") or "",
+                         location=row.get("Location") or "",
+                         url=row.get("URL") or "")
+    raw = row.get("Bucket") or ""
+    p.bucket = LABEL_BUCKET.get(raw, raw)
+    p.evidence = row.get("Requirement evidence") or ""
+    p.details = row.get("Details") or ""
+    p.setting = row.get("Setting") or None
+    p.drive_time_bucket = row.get("Drive time") or None
+    p.tier = row.get("Tier") or ""
+    p.is_new = False
+    p.status = row.get("Status") or "unapplied"
+    p.stale = (row.get("Last seen") or "")[:10]
+    return p
 
 
 def load_ledger() -> dict:
@@ -493,6 +520,22 @@ def build(rows, review, quick=False):
         if row is not None and normalize_status(row.get("Status")) == "closed":
             row["Status"] = "unapplied"
 
+    # An employer this scan could not read keeps its open rows on the page,
+    # marked with the date they were last confirmed. They used to vanish:
+    # on 2026-12-26, 31 of 76 apply-now rows were missing from the page (9
+    # Seton STAFF NURSE I among them) only because their source failed.
+    # These rows are never written back, never marked new, never seen.
+    carried = []
+    for key, row in ledger.items():
+        if key in live or row.get("Employer") in covered:
+            continue
+        if not is_open(row.get("Status")):
+            continue
+        carried.append(posting_from_ledger(row))
+    if carried:
+        print(f"  carried forward {len(carried)} open rows from employers "
+              f"not read this scan")
+
     # Remember when an application became active. This is a scanner-owned
     # column: "Applied On" is yours and is never written here, but it is
     # also the field that gets skipped when you are editing a CSV on a
@@ -515,7 +558,7 @@ def build(rows, review, quick=False):
     # have marked — active or finished — comes off the lists below and
     # lives in its own section, which is what "remove it from the main
     # page" means. Nothing here is ever dropped, only moved.
-    open_shown = [p for p in shown if is_open(getattr(p, "status", ""))]
+    open_shown = [p for p in shown if is_open(getattr(p, "status", ""))] + carried
     new_open = [p for p in new if is_open(getattr(p, "status", ""))]
 
     # Three groups, the same three the phone page uses, so the counts on
@@ -540,7 +583,15 @@ def build(rows, review, quick=False):
     soon = by_tier([p for p in open_shown if group(p) == "soon"])
     watch = by_tier([p for p in open_shown if group(p) == "notyet"])
 
-    d = Digest(shown=shown, top=top, new=new_open, watch=watch, soon=soon,
+    d = Digest(shown=shown, top=top,
+               # "New since last scan" is read as a list to act on, and it
+               # sat directly under "Worth applying to now" — so every new
+               # Staff Nurse II posting landed in it (110 of the last 404
+               # rows, 2026-12-26). A row he cannot apply to is already
+               # listed in "Needs acute experience" / "Reachable soon";
+               # this section is only the new things he can act on today.
+               new=[p for p in new_open if group(p) == "now"],
+               watch=watch, soon=soon,
                active=active_applications(ledger),
                finished=finished_applications(ledger),
                review=review, hidden=hidden, now=now,
@@ -573,6 +624,7 @@ def build(rows, review, quick=False):
         "evidence": (p.evidence or "")[:300],
         "url": p.url,
         "tier": ledger[p.key]["Tier"],
+        "stale": getattr(p, "stale", "") or "",
         "age_days": _age_days(ledger[p.key].get("Posted", "")),
         # Days since the TRACKER first saw it. Drives the NEW badge.
         "seen_days": _age_days(ledger[p.key].get("First seen", "")),

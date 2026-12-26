@@ -2775,6 +2775,112 @@ check("a one-job alert comment says 'posting', not 'postings'",
       NT.comment_body(_cb_rows[:1], "jayde89/Nurse-Job-Tracker")
       .startswith("1 new RN posting you can apply to today."), True)
 
+# ── the leak fixes of 2026-12-26 ─────────────────────────────────────
+
+# A bare-phrase tenure: Sutter writes "2 recent relevant experience" with
+# no "years", and that row was offered as apply-now while its twins
+# ("2 years of recent relevant experience") sat in F_tenure.
+check("a bare '2 recent relevant experience' is 24 months",
+      MP.required_months("TYPICAL EXPERIENCE: 2 recent relevant experience"), 24)
+check("a bare-phrase tenure puts the posting in F_tenure, not apply-now",
+      MP.tier_for("No experience required",
+                  evidence="TYPICAL EXPERIENCE: 2 recent relevant experience",
+                  title="Registered Nurse, Interventional Radiology"),
+      "F_tenure")
+check("a preferred experience line is still no requirement",
+      MP.required_months("Previous acute care experience is strongly preferred."),
+      None)
+
+
+class _FakePosting:
+    def __init__(self, key, bucket, title, evidence="", employer="Contra Costa County"):
+        self.employer = key.split("::")[0] if "::" in key else employer
+        self.req_id = key.split("::")[-1]
+        self.key = key
+        self.title, self.evidence, self.bucket = title, evidence, bucket
+        self.location, self.url = "Martinez", "https://example.invalid/1"
+        self.drive_time_bucket, self.details = "30-60", ""
+        self.posted_date, self.setting = "", ""
+
+
+def _outputs_after_build(ledger_rows, scanned, sources):
+    """Like _ledger_after_build, but also returns DIGEST.md and index.html."""
+    tmp = tempfile.mkdtemp()
+    orig = (S.STATE_DIR, S.SOURCES_PATH, S.LEDGER_PATH, S.SEEN_PATH,
+            os.getcwd())
+    S.STATE_DIR = os.path.join(tmp, "state")
+    S.SOURCES_PATH = os.path.join(S.STATE_DIR, "sources.json")
+    S.SEEN_PATH = os.path.join(S.STATE_DIR, "seen.json")
+    S.LEDGER_PATH = os.path.join(tmp, "applications.csv")
+    os.makedirs(S.STATE_DIR, exist_ok=True)
+    os.chdir(tmp)
+    try:
+        with open(S.SOURCES_PATH, "w") as f:
+            json.dump(sources, f)
+        with open(S.LEDGER_PATH, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=S.LEDGER_FIELDS)
+            w.writeheader()
+            for r in ledger_rows:
+                w.writerow({k: r.get(k, "") for k in S.LEDGER_FIELDS})
+        S.build(scanned, [], quick=False)
+        out = {"md": open("DIGEST.md").read(),
+               "html": open("index.html").read()}
+        with open(S.LEDGER_PATH) as f:
+            out["ledger"] = {r["Key"]: r for r in csv.DictReader(f)}
+        return out
+    finally:
+        (S.STATE_DIR, S.SOURCES_PATH, S.LEDGER_PATH, S.SEEN_PATH,
+         cwd) = orig
+        os.chdir(cwd)
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+# "New since last scan" sat right under "Worth applying to now" and listed
+# every new posting — 110 of the last 404 rows there were Staff Nurse II
+# roles he cannot apply to.
+_o = _outputs_after_build([], [_FakePosting("Sutter Health::R-1",
+                           "LEVEL_II_TITLE", "Staff Nurse II, Med/Tele PCU9",
+                           "Staff Nurse II, Med/Tele PCU9")], _HEALTHY)
+check("a new Staff Nurse II is NOT in 'New since last scan'",
+      "## New since last scan — 0" in _o["md"], True)
+check("...but it is still listed under Needs acute experience",
+      "Staff Nurse II, Med/Tele PCU9" in _o["md"].split("## Needs acute experience")[1],
+      True)
+_o2 = _outputs_after_build([], [_FakePosting("Contra Costa County::9",
+                            "STAFF_NURSE_I", "Staff Nurse I",
+                            "New graduates welcome.")], _HEALTHY)
+check("a new apply-now posting IS in 'New since last scan'",
+      "## New since last scan — 1" in _o2["md"], True)
+
+# A source that failed erased its rows from the page: 31 of 76 apply-now
+# rows were missing on 2026-12-26, 9 Seton STAFF NURSE I among them.
+_carry_row = {"Key": "Contra Costa County::1", "Employer": "Contra Costa County",
+              "Status": "unapplied", "Location": "Martinez",
+              "Drive time": "30-60", "URL": "https://example.invalid/1",
+              "First seen": "2026-09-01T00:00", "Last seen": "2026-12-17T09:00:00+00:00"}
+_carry_row.update({"Tier": "A_newgrad", "Bucket": "Level I / new grad",
+                   "Title": "STAFF NURSE I", "Details": "",
+                   "Requirement evidence": "New graduates welcome."})
+_c = _outputs_after_build([_carry_row], [], _DEGRADED)
+check("an open row from a source not read this scan stays on the page",
+      "STAFF NURSE I" in _c["md"], True)
+check("...and is shown as Worth applying to now",
+      "## Worth applying to now — 1" in _c["md"], True)
+check("...and its ledger row is not rewritten by the carry-forward",
+      (_c["ledger"]["Contra Costa County::1"]["Last seen"],
+       _c["ledger"]["Contra Costa County::1"]["Status"]),
+      ("2026-12-17T09:00:00+00:00", "unapplied"))
+check("...and the phone card says when it was last confirmed",
+      "LAST SEEN 2026-12-17" in _c["html"], True)
+
+# Workday's edge 429s without the tenant's own Referer/Origin; that cost
+# five hospitals 25-35 of 40 scans before 2026-12-26.
+_wd = A.WorkdayCXS("El Camino Health", "ech.wd5.myworkdayjobs.com", "ech", "ech")
+check("Workday CXS requests carry a Referer and Origin",
+      (_wd._hdrs().get("Referer"), _wd._hdrs().get("Origin")),
+      ("https://ech.wd5.myworkdayjobs.com/ech",
+       "https://ech.wd5.myworkdayjobs.com"))
+
 if __name__ == "__main__":
     failed = [(n, d) for n, ok, d in CASES if not ok]
     for name, ok, detail in CASES:

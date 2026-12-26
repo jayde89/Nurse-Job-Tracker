@@ -306,6 +306,17 @@ class WorkdayCXS:
         # shared myworkdaysite.com host at /recruiting/sutterhealth/SH.
         self.url_prefix = url_prefix if url_prefix is not None else f"/{site}"
 
+    def _hdrs(self) -> dict:
+        """
+        Workday's edge returns 429 to a request that has no Referer/Origin
+        of the tenant's own careers site. With them the same call answers
+        200 with the posting list; without them every tenant but Sutter sat
+        at 429 for weeks (El Camino, MarinHealth, John Muir, Salinas Valley,
+        Marshall, 5-12 successes in 40 scans — verified 2026-12-26).
+        """
+        return {"Referer": f"https://{self.host}{self.url_prefix}",
+                "Origin": f"https://{self.host}"}
+
     # 50 pages x 20 = exactly 1000, which is not a coincidence: Sutter has
     # 1203 postings and the scan was stopping dead on the cap, hiding 202 of
     # them and 4 in-range RN roles with them. The loop already exits on
@@ -317,7 +328,8 @@ class WorkdayCXS:
         for _ in range(max_pages):
             body = _request(f"{self.base}/jobs",
                             data={"appliedFacets": {}, "limit": self.PAGE,
-                                  "offset": offset, "searchText": ""})
+                                  "offset": offset, "searchText": ""},
+                            headers=self._hdrs())
             d = json.loads(body)
             # Only page 1 reports a trustworthy total. El Camino's tenant
             # returns total=0 on every subsequent page, which silently
@@ -379,7 +391,8 @@ class WorkdayCXS:
                 continue
             try:
                 path = "/job/" + p.url.split("/job/", 1)[1]
-                d = json.loads(_request(f"{self.base}{path}")).get(
+                d = json.loads(_request(f"{self.base}{path}",
+                                        headers=self._hdrs())).get(
                     "jobPostingInfo", {})
             except Exception as e:                      # noqa: BLE001
                 print(f"     multi-location resolve failed {p.req_id}: {e}")
@@ -401,7 +414,8 @@ class WorkdayCXS:
         # .../wday/cxs/ech/ech.wd5.myworkdayjobs.com/ech/job/... -> 422 on
         # every detail fetch.
         path = "/job/" + p.url.split("/job/", 1)[1]
-        d = json.loads(_request(f"{self.base}{path}")).get("jobPostingInfo", {})
+        d = json.loads(_request(f"{self.base}{path}",
+                                headers=self._hdrs())).get("jobPostingInfo", {})
         # _html_to_text, not a flat tag strip. Workday's jobDescription is
         # a bulleted requirements list, and stripping every tag to a space
         # merges the bullets: John Muir's evidence read "Graduate of an
@@ -997,14 +1011,28 @@ class NeoGov:
         out: list[Posting] = []
         self.reached = set()
         deadline = time.monotonic() + self.BUDGET_SEC
-        for slug, (name, city) in self._rotated_agencies():
-            if time.monotonic() > deadline:
+        agencies = self._rotated_agencies()
+        # One sick agency must not spend the whole budget. A 45s timeout x 4
+        # retries is ~3 minutes, so two timeouts used to leave the remaining
+        # agencies unread: on 21 of 40 scans (Dec 2026) NEOGOV read 0-7 of 11
+        # agencies. Slicing the budget gives each agency its own clock, so
+        # all of them are at least attempted every run.
+        slice_sec = self.BUDGET_SEC / max(1, len(agencies))
+        for slug, (name, city) in agencies:
+            started = time.monotonic()
+            if started > deadline:
                 print(f"     {name}: skipped, adapter budget "
                       f"({self.BUDGET_SEC}s) spent")
                 continue
+            agency_deadline = min(deadline, started + slice_sec)
             seen: set[str] = set()
             ok = True
             for page in range(1, self.MAX_PAGES + 1):
+                if time.monotonic() > agency_deadline:
+                    print(f"     {name}: page {page} skipped, its "
+                          f"{slice_sec:.0f}s slice is spent")
+                    ok = False
+                    break
                 url = f"{self.BASE}/{slug}?page={page}{self.SORT}"
                 try:
                     body = _request(url, headers=self.XHR,
