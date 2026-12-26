@@ -414,12 +414,14 @@ class WorkdayCXS:
         # .../wday/cxs/ech/ech.wd5.myworkdayjobs.com/ech/job/... -> 422 on
         # every detail fetch.
         path = "/job/" + p.url.split("/job/", 1)[1]
-        # Detail calls come straight after the listing sweep and Workday
-        # throttles them harder: 38 of them 429ed on 2026-12-26. More tries
-        # with the longer backoff (1+2+4+8s) gets most through.
+        # Workday throttles detail calls from GitHub's runner IPs: 40-60 of
+        # them 429 on a scan whatever headers we send, and retrying harder
+        # (5 tries) only added 13 minutes to the run without saving one of
+        # them (2026-12-26). Leave the default 3 tries; a row whose detail
+        # fails is classified from its title, which still puts every Level
+        # II title in F/E, and the card says no requirement was quoted.
         d = json.loads(_request(f"{self.base}{path}",
-                                headers=self._hdrs(),
-                                retries=5)).get("jobPostingInfo", {})
+                                headers=self._hdrs())).get("jobPostingInfo", {})
         # _html_to_text, not a flat tag strip. Workday's jobDescription is
         # a bulleted requirements list, and stripping every tag to a space
         # merges the bullets: John Muir's evidence read "Graduate of an
