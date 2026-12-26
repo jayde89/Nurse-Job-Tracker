@@ -2881,6 +2881,18 @@ check("Workday CXS requests carry a Referer and Origin",
       ("https://ech.wd5.myworkdayjobs.com/ech",
        "https://ech.wd5.myworkdayjobs.com"))
 
+# NEOGOV's 600s budget cannot sweep all eleven agencies on a slow day; each
+# scan takes its third and the three scans of a day cover the rest.
+_ng_all = A.NeoGov()
+check("the NEOGOV slices together cover every agency",
+      {x[0] for w in range(A.NeoGov.SLICES)
+       for x in _ng_all._scan_agencies(which=w)},
+      set(_ng_all.AGENCIES))
+check("no NEOGOV slice overlaps another",
+      sum(len(_ng_all._scan_agencies(which=w)) for w in range(3)), len(_ng_all.AGENCIES))
+check("a single-agency NEOGOV config reads all of it",
+      len(A.NeoGov(agencies={"a": ("Agency A", "Oakland")})._scan_agencies()), 1)
+
 if __name__ == "__main__":
     failed = [(n, d) for n, ok, d in CASES if not ok]
     for name, ok, detail in CASES:

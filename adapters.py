@@ -414,8 +414,12 @@ class WorkdayCXS:
         # .../wday/cxs/ech/ech.wd5.myworkdayjobs.com/ech/job/... -> 422 on
         # every detail fetch.
         path = "/job/" + p.url.split("/job/", 1)[1]
+        # Detail calls come straight after the listing sweep and Workday
+        # throttles them harder: 38 of them 429ed on 2026-12-26. More tries
+        # with the longer backoff (1+2+4+8s) gets most through.
         d = json.loads(_request(f"{self.base}{path}",
-                                headers=self._hdrs())).get("jobPostingInfo", {})
+                                headers=self._hdrs(),
+                                retries=5)).get("jobPostingInfo", {})
         # _html_to_text, not a flat tag strip. Workday's jobDescription is
         # a bulleted requirements list, and stripping every tag to a space
         # merges the bullets: John Muir's evidence read "Graduate of an
@@ -1001,6 +1005,24 @@ class NeoGov:
         offset = int(time.time() // 3600) % len(items)
         return items[offset:] + items[:offset]
 
+    # Three scans a day, so each scan takes its own third of the agencies
+    # and the day covers all eleven. Reading two pages of every agency in
+    # one run (the first attempt at fixing this) was worse than useless:
+    # the listing is sorted by title, so two pages is a truncation of the
+    # alphabet, not a sample — "Registered Nurse" starts past page 2.
+    # Unread agencies are reported as missed and their rows are carried
+    # forward rather than closed.
+    SLICES = 3
+
+    def _scan_agencies(self, which: int | None = None):
+        items = self._rotated_agencies()
+        if len(items) < 4:            # tests and one-agency configs read all
+            return items
+        if which is None:
+            which = int(time.time() // 3600) // 8 % self.SLICES
+        n = -(-len(items) // self.SLICES)
+        return items[which * n:(which + 1) * n]
+
     def all_employers(self) -> set[str]:
         """Every agency this adapter is responsible for, read or not.
         The gap between this and covered_employers() is what the digest
@@ -1011,12 +1033,11 @@ class NeoGov:
         out: list[Posting] = []
         self.reached = set()
         deadline = time.monotonic() + self.BUDGET_SEC
-        agencies = self._rotated_agencies()
+        agencies = self._scan_agencies()
         # One sick agency must not spend the whole budget. A 45s timeout x 4
         # retries is ~3 minutes, so two timeouts used to leave the remaining
-        # agencies unread: on 21 of 40 scans (Dec 2026) NEOGOV read 0-7 of 11
-        # agencies. Slicing the budget gives each agency its own clock, so
-        # all of them are at least attempted every run.
+        # agencies unread. Each agency gets an equal share of the budget, so
+        # more of them finish rather than all being cut off at page 2.
         slice_sec = self.BUDGET_SEC / max(1, len(agencies))
         for slug, (name, city) in agencies:
             started = time.monotonic()
