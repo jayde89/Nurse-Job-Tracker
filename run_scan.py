@@ -417,7 +417,15 @@ def build(rows, review, quick=False):
     seen = load_seen()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
-    shown = [p for p in rows if p.bucket in C.SHOW]
+    # Jayde, 2026-09-09 and again 2026-12-31: no Staff Nurse II role should
+    # reach him. A Level II+ grade in the title is not a job he can apply
+    # to, and listing it in the "watch" section behind a toggle still read
+    # as the tracker handing him Staff Nurse II jobs. Hidden entirely:
+    # never on the page, never in DIGEST.md, never in an alert email —
+    # still in the ledger history, never counted closed (live is `rows`).
+    hide_keys = {p.key for p in rows if C.title_is_grade_ii(p.title)}
+    shown = [p for p in rows
+             if p.bucket in C.SHOW and p.key not in hide_keys]
     hidden = len(rows) - len(shown)
     for p in shown:
         p.is_new = p.key not in seen

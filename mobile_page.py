@@ -68,6 +68,12 @@ TIER_HEADING = {
     # new grads, and a posting that says outright it does not.
     "D_unit":       "Specialty unit, no sign it takes new grads",
     "G_no_newgrads": "Says no new grads",
+    # A posting with no requirement sentence at all is not a verdict: an
+    # empty quote usually means the detail page never loaded (Workday's
+    # 429s) or the posting states nothing. It was sitting in the list of
+    # jobs to apply to until 2026-12-31 — the alert email that morning
+    # offered a "RN Case Manger II" whose evidence cell was blank.
+    "H_noquote":    "No requirement quoted — open it before applying",
 }
 TIER_ORDER = list(TIER_HEADING)
 TIER_RANK = {t: i for i, t in enumerate(TIER_ORDER)}
@@ -83,7 +89,7 @@ APPLY_NOW = frozenset({"A_open", "A_newgrad", "A_pref", "A_spec_entry",
                        "B_bridge", "C_unclear"})
 REACHABLE_SOON = frozenset({"B_soon"})
 NOT_YET = frozenset({"D_specialty", "E_acute_req", "F_tenure",
-                     "D_unit", "G_no_newgrads"})
+                     "D_unit", "G_no_newgrads", "H_noquote"})
 # Kept under its old name: "eligible" has always meant "apply to today".
 ELIGIBLE = APPLY_NOW
 
@@ -530,7 +536,9 @@ def _tier_from_bucket(bucket: str, *, setting: str = "", evidence: str = "",
         # than crowding the top of the list.
         return "A_spec_entry" if _SPECIALTY.search(title) else "A_newgrad"
     if bucket == "Requirements unclear":
-        return "C_unclear"
+        # With a quote it is worth a look; with no quote at all there is no
+        # verdict to act on — see H_noquote.
+        return "C_unclear" if ev.strip() else "H_noquote"
     if bucket == "Experience required, not acute":
         if specialist:
             return "D_specialty"
