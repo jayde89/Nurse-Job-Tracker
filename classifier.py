@@ -527,6 +527,29 @@ TITLE_LEVEL_I_COMBINED = re.compile(
 TITLE_LEVEL_II_GRADED = re.compile(
     r"(?i)\b(?:nurse|rn)" + _GRADE_WORD + r"\s*(ii|iii|iv|2|3|4)\b")
 
+# The grade can also sit a few words past the noun: MarinHealth's
+# "RN Case Manger II, Care Coordination" came through as apply-now on
+# 2026-12-31 because the numeral was not adjacent to "RN". A combined
+# "I/II" ladder is NOT a grade — it is an entry rung a new graduate is
+# hired into at the I step — so it is excluded before this is read.
+TITLE_LEVEL_II_TRAILING = re.compile(
+    r"(?i)\b(?:nurse|rn)\b(?:\s+[\w/&.,-]+){1,3}\s+(ii|iii|iv)\b")
+_LADDER_I_II = re.compile(r"(?i)\b(?:level\s*)?i\s*/\s*(?:ii|2)\b")
+
+
+def title_is_grade_ii(title: str) -> bool:
+    """True when the title itself carries a Level II+ grade.
+
+    Jayde, 2026-09-09: no Staff Nurse II role should reach him. The scan
+    uses this to keep such postings off every page, and classify() uses it
+    so a title-only read cannot land them in apply-now.
+    """
+    t = title or ""
+    if _LADDER_I_II.search(t):
+        return False
+    return bool(TITLE_LEVEL_II_GRADED.search(t)
+                or TITLE_LEVEL_II_TRAILING.search(t))
+
 # "Sub-acute", "post-acute" and "non-acute" are not acute care — they are
 # the settings the user's own criteria call basic RN experience that is
 # not acute care, and a posting asking for that experience belongs on the
@@ -943,7 +966,7 @@ def classify(title: str, description: str) -> Verdict:
     v = _classify_requirements(title, description)
     if v.bucket in ("STAFF_NURSE_I", "ACUTE_REQUIRED"):
         return v
-    if TITLE_LEVEL_II_GRADED.search(title or ""):
+    if title_is_grade_ii(title):
         return Verdict("LEVEL_II_TITLE", title or "",
                        "title is a graded Level II+ role, the rung above the "
                        "one a new graduate is hired into")

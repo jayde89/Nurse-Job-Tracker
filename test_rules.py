@@ -2843,9 +2843,15 @@ _o = _outputs_after_build([], [_FakePosting("Sutter Health::R-1",
                            "Staff Nurse II, Med/Tele PCU9")], _HEALTHY)
 check("a new Staff Nurse II is NOT in 'New since last scan'",
       "## New since last scan — 0" in _o["md"], True)
-check("...but it is still listed under Needs acute experience",
-      "Staff Nurse II, Med/Tele PCU9" in _o["md"].split("## Needs acute experience")[1],
-      True)
+# 2026-12-31: Jayde, "I'm still getting staff nurse II jobs in the job
+# tracker" — the watch group behind the toggle was still the tracker
+# handing them to him. Hidden from every output, ledger history kept.
+check("a Staff Nurse II is nowhere in DIGEST.md", 
+      "Staff Nurse II, Med/Tele PCU9" in _o["md"], False)
+check("a Staff Nurse II is nowhere on the phone page",
+      "Staff Nurse II, Med/Tele PCU9" in _o["html"], False)
+check("...and it does not enter the ledger as a new row",
+      "Sutter Health::R-1" in _o["ledger"], False)
 _o2 = _outputs_after_build([], [_FakePosting("Contra Costa County::9",
                             "STAFF_NURSE_I", "Staff Nurse I",
                             "New graduates welcome.")], _HEALTHY)
@@ -2892,6 +2898,31 @@ check("no NEOGOV slice overlaps another",
       sum(len(_ng_all._scan_agencies(which=w)) for w in range(3)), len(_ng_all.AGENCIES))
 check("a single-agency NEOGOV config reads all of it",
       len(A.NeoGov(agencies={"a": ("Agency A", "Oakland")})._scan_agencies()), 1)
+
+# ── Staff Nurse II out of the tracker for good (2026-12-31) ──────────
+
+check("a trailing grade is still a Level II title: RN Case Manger II",
+      C.title_is_grade_ii("RN Case Manger II, Care Coordination, Full-Time, Days"),
+      True)
+check("Staff Nurse II, Neuro ICU is a Level II title",
+      C.title_is_grade_ii("Staff Nurse II, Neuro ICU"), True)
+check("a I/II ladder title is NOT a Level II title",
+      C.title_is_grade_ii("Registered Nurse Level I/II"), False)
+check("Public Health Nurse Level I/II is not a Level II title",
+      C.title_is_grade_ii("Public Health Nurse Level I/II"), False)
+check("classify reads a trailing-II title as LEVEL_II_TITLE",
+      C.classify("RN Case Manger II, Care Coordination, Full-Time, Days", "").bucket,
+      "LEVEL_II_TITLE")
+
+# A posting with no requirement sentence is not a verdict to act on.
+check("an UNCLEAR row with no quote is not apply-now",
+      MP.tier_for("Requirements unclear", evidence="", title="Staff RN- Med Surg"),
+      "H_noquote")
+check("...and sits behind the toggle, not in today's list",
+      MP.group_for("H_noquote"), "notyet")
+check("an UNCLEAR row with a quote still is apply-now",
+      MP.tier_for("Requirements unclear", evidence="Current RN license required.",
+                  title="Registered Nurse"), "C_unclear")
 
 if __name__ == "__main__":
     failed = [(n, d) for n, ok, d in CASES if not ok]
