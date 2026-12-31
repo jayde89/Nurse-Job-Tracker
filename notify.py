@@ -24,6 +24,7 @@ import csv
 import os
 import sys
 
+import classifier as C
 import mobile_page as MP
 import run_scan as R
 
@@ -44,7 +45,19 @@ WORTH_APPLYING = {"Level I / new grad", "No experience required"}
 
 
 def applicable(r) -> bool:
-    tier = (r.get("Tier") or "").strip()
+    title = r.get("Title") or ""
+    # No Level II+ title is ever offered.
+    if C.title_is_grade_ii(title):
+        return False
+    # Recomputed from the posting's own sentence rather than read off the
+    # stored Tier. A row the scan now hides is never rewritten, so its old
+    # Tier plus First seen == Last seen kept it "new" and the alert emailed
+    # it again on every scan — the "RN Case Manger II" went out on #176,
+    # #178 and #180 (2026-12-31) after it had already been hidden.
+    tier = MP.tier_for(r.get("Bucket") or "",
+                       setting=r.get("Setting") or "",
+                       evidence=r.get("Requirement evidence") or "",
+                       title=title)
     if tier:
         return tier in APPLY_NOW
     return r.get("Bucket") in WORTH_APPLYING
