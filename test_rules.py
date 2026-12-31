@@ -2944,6 +2944,23 @@ check("an UNCLEAR row with a quote still is apply-now",
       MP.tier_for("Requirements unclear", evidence="Current RN license required.",
                   title="Registered Nurse"), "C_unclear")
 
+# A hidden Level II row is never rewritten by the scan, so its stored Tier
+# and First seen == Last seen keep it "new": the alert re-sent the same
+# "RN Case Manger II" on #176, #178 and #180 after it was already hidden.
+check("a hidden Level II row never re-alerts",
+      NT.applicable({"Title": "RN Case Manger II, Care Coordination, Full-Time, Days",
+                     "Tier": "C_unclear", "Bucket": "Requirements unclear",
+                     "Requirement evidence": "", "Status": "unapplied"}), False)
+check("a stale UNCLEAR row with no quote never re-alerts",
+      NT.applicable({"Title": "Staff RN- Med Surg", "Tier": "C_unclear",
+                     "Bucket": "Requirements unclear",
+                     "Requirement evidence": "", "Status": "unapplied"}), False)
+check("a real new apply-now row still alerts",
+      NT.applicable({"Title": "Staff Nurse I", "Tier": "A_newgrad",
+                     "Bucket": "Level I / new grad",
+                     "Requirement evidence": "New graduates welcome.",
+                     "Status": "unapplied"}), True)
+
 if __name__ == "__main__":
     failed = [(n, d) for n, ok, d in CASES if not ok]
     for name, ok, detail in CASES:
