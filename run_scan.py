@@ -607,7 +607,9 @@ def build(rows, review, quick=False):
                watch=watch, soon=soon,
                active=active_applications(ledger),
                finished=finished_applications(ledger),
-               review=review, hidden=hidden, now=now,
+               review=[p for p in review
+                       if not C.title_is_grade_ii(getattr(p, "title", ""))],
+               hidden=hidden, now=now,
                sources=load_sources(), quick=quick)
 
     html = render(d)
