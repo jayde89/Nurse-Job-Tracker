@@ -539,6 +539,11 @@ def build(rows, review, quick=False):
             continue
         if not is_open(row.get("Status")):
             continue
+        # A carried row skips the grade-II hide above (it never went through
+        # `rows`), so two Seton "*STAFF NURSE II" rows on 2026-12-31 came
+        # back through this path. Hide them here too.
+        if C.title_is_grade_ii(row.get("Title") or ""):
+            continue
         carried.append(posting_from_ledger(row))
     if carried:
         print(f"  carried forward {len(carried)} open rows from employers "
