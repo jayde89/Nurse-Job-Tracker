@@ -2879,6 +2879,16 @@ check("...and its ledger row is not rewritten by the carry-forward",
 check("...and the phone card says when it was last confirmed",
       "LAST SEEN 2026-12-17" in _c["html"], True)
 
+# The carry-forward path skips the `rows` grade-II hide, so a stale
+# Staff Nurse II from an unread source (two Seton rows, 2026-12-31) came
+# back through it. The carry loop must run the same test.
+_carry_l2 = dict(_carry_row, Title="STAFF NURSE II", Tier="E_acute_req",
+                 Bucket="Level II role")
+_c2 = _outputs_after_build([_carry_l2], [], _DEGRADED)
+check("a carried Staff Nurse II stays hidden",
+      ("STAFF NURSE II" in _c2["md"], "STAFF NURSE II" in _c2["html"]),
+      (False, False))
+
 # Workday's edge 429s without the tenant's own Referer/Origin; that cost
 # five hospitals 25-35 of 40 scans before 2026-12-26.
 _wd = A.WorkdayCXS("El Camino Health", "ech.wd5.myworkdayjobs.com", "ech", "ech")
