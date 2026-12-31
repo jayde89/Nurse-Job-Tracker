@@ -2803,7 +2803,7 @@ class _FakePosting:
         self.posted_date, self.setting = "", ""
 
 
-def _outputs_after_build(ledger_rows, scanned, sources):
+def _outputs_after_build(ledger_rows, scanned, sources, review=None):
     """Like _ledger_after_build, but also returns DIGEST.md and index.html."""
     tmp = tempfile.mkdtemp()
     orig = (S.STATE_DIR, S.SOURCES_PATH, S.LEDGER_PATH, S.SEEN_PATH,
@@ -2822,7 +2822,7 @@ def _outputs_after_build(ledger_rows, scanned, sources):
             w.writeheader()
             for r in ledger_rows:
                 w.writerow({k: r.get(k, "") for k in S.LEDGER_FIELDS})
-        S.build(scanned, [], quick=False)
+        S.build(scanned, review or [], quick=False)
         out = {"md": open("DIGEST.md").read(),
                "html": open("index.html").read()}
         with open(S.LEDGER_PATH) as f:
@@ -2888,6 +2888,16 @@ _c2 = _outputs_after_build([_carry_l2], [], _DEGRADED)
 check("a carried Staff Nurse II stays hidden",
       ("STAFF NURSE II" in _c2["md"], "STAFF NURSE II" in _c2["html"]),
       (False, False))
+
+# Same title, one more place it can surface: the "Location needs checking"
+# list at the end of DIGEST.md (a Sutter "Clinical Nurse II Oncology" sat
+# there on the 20:20 scan).
+_rev = _FakePosting("Sutter Health::R-7", "ACUTE_REQUIRED",
+                    "Clinical Nurse II Oncology")
+_o3 = _outputs_after_build([], [], _HEALTHY, review=[_rev])
+check("a graded Level II in the location-review list is hidden too",
+      ("Clinical Nurse II Oncology" in _o3["md"],
+       "Clinical Nurse II Oncology" in _o3["html"]), (False, False))
 
 # Workday's edge 429s without the tenant's own Referer/Origin; that cost
 # five hospitals 25-35 of 40 scans before 2026-12-26.
