@@ -1,16 +1,16 @@
 # Staff RN openings within two hours of Oakland
 
-_Scanned 2027-01-02 10:32 UTC. 169 shown._
-_Sources: 24/29 ok_ — failed: Seton Medical Center (AHMC), Sonoma Valley Hospital, US Dept of Veterans Affairs, Vibra Healthcare — not read this scan: City of Berkeley, City of Oakland, County of San Mateo, County of Santa Clara, Marin County, Napa County, Solano County
+_Scanned 2027-01-02 20:26 UTC. 162 shown._
+_Sources: 24/29 ok_ — failed: Seton Medical Center (AHMC), Sonoma Valley Hospital, US Dept of Veterans Affairs, Vibra Healthcare — not read this scan: City of Berkeley, City of Oakland, Contra Costa County, County of Monterey, County of San Mateo, County of Santa Clara, Marin County, Napa County, Sacramento County, Solano County
 
-**58 you can apply to now** — Level I, new grad or residency, no
+**56 you can apply to now** — Level I, new grad or residency, no
 experience required, or basic experience that is not acute care, and not
 already in your pile. 24 more are reachable soon (6 to 12 months
-of general experience). 111 need acute experience or more years;
+of general experience). 113 need acute experience or more years;
 they are at the bottom, to watch, not to apply to.
 Nothing sent yet.
 
-## Worth applying to now — 58
+## Worth applying to now — 56
 
 Open to you today. Hospital roles come first; skilled nursing sits below
 them, and postings that state no requirement come last.
@@ -33,7 +33,6 @@ them, and postings that state no requirement come last.
 | 60-90 | [Public Health Nurse Level I/II](https://www.governmentjobs.com/careers/sacramento/jobs/980990/public-health-nurse-level-i-ii)<br>DHHS - Health & Human Services | Sacramento County | Sacramento | Level I / new grad | Public Health Nurse Level I/II |
 | 60-90 | [Registered Nurse D/CF (Level I/II)](https://www.governmentjobs.com/careers/sacramento/jobs/454059/registered-nurse-d-cf-level-i-ii)<br>County Wide | Sacramento County | Sacramento | Level I / new grad | Registered Nurse D/CF (Level I/II) |
 | 60-90 | [Registered Nurse Level I/II](https://www.governmentjobs.com/careers/sacramento/jobs/2579173/registered-nurse-level-i-ii)<br>Health Services | Sacramento County | Sacramento | Level I / new grad | Registered Nurse Level I/II |
-| 90-120 | [Staff RN- Med Surg](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Staff-RN--Med-Surg_R7071)<br>Full-time · Nights · $59.28–$71.14/hr | Marshall Medical Center | Placerville, CA | Level I / new grad | ...rpreting cardiac rhythm prior to independent cardiac rhythm interpretation required. New graduates may be considered.... |
 | 30-60 | [Registered Nurse](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/294975)<br>Long-term acute care · Full-time · $55.50–$73.39/hr | Kentfield Hospital (AAM) | Kentfield, CA 94904-1418 | No experience required | Previous acute care experience is strongly preferred. |
 | 30-60 | [Registered Nurse](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/335544)<br>Long-term acute care · Full-time · $55.50–$73.39/hr | Kentfield Hospital (AAM) | Kentfield, CA 94904-1418 | No experience required | Previous acute care experience is strongly preferred. |
 | 60-90 | [RN Surgery - Full-time, Dayshift](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73978)<br>Full-time · Day | Adventist Health | Lodi, CA | No experience required | Acute care facility experience: Preferred. |
@@ -67,7 +66,6 @@ them, and postings that state no requirement come last.
 | <30 | [Registered Nurse (RN) - PRN](https://pacs.wd108.myworkdayjobs.com/pacs/job/St-Francis-Healthcare-Center/Registered-Nurse--RN----PRN_JR193040)<br>St Francis Healthcare Center · Skilled nursing · Per diem · AM / PM / NOC · $50.00/hr | PACS Group | Hayward | No experience required | Experience in skilled nursing, post-acute care, or long-term care is preferred but not required. |
 | <30 | [Registered Nurse (RN)](https://pacs.wd108.myworkdayjobs.com/pacs/job/Rossmoor-Post-Acute/Registered-Nurse--RN-_JR190983)<br>Rossmoor Post Acute · Skilled nursing · Full-time · Night | PACS Group | Walnut Creek | No experience required | Previous skilled nursing or post-acute experience preferred. |
 | 30-60 | [Supervising Public Health Nurse (1003)](https://www.governmentjobs.com/careers/marincounty/jobs/5578468/supervising-public-health-nurse-1003)<br>Health & Human Services | Marin County | San Rafael | Requirements unclear |  |
-| 30-60 | [Public Health Nurse (Senior)](https://www.governmentjobs.com/careers/solanocounty/jobs/5302587/public-health-nurse-senior)<br>Health & Social Services Dept | Solano County | Fairfield | Requirements unclear |  |
 | 60-90 | [RN STAFF 1(ER - NOC)](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/208619)<br>Full-time · NOC · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
 | 60-90 | [RN STAFF 1(MED/SURG - NOC) ](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/216979)<br>Full-time · NOC · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
 | 60-90 | [RN STAFF 1(MED/SURG - DAYS) ](https://www.paycomonline.net/v4/ats/web.php/portal/6E98B18765E97222DA6D2EA19DFDE450/jobs/216960)<br>Full-time · Days · $58.83–$58.83/hr | Dameron Hospital (AAM) | Stockton, CA 95203 | Requirements unclear | Experience: An RN I is an RN who has less than 6 months acute care experience. |
@@ -119,14 +117,13 @@ You reach a year in 2027, so they are close, but not today's list.
 | <30 | [Registered Nurse - Heart Failure Clinic](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11237)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | 1 year of recent ambulatory nursing experience caring for cardiac patients and an established working knowledge of diuretics and electrolytes in the H |
 | <30 | [NURSE PRACT PD](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9299)<br>Full-time | UCSF Health | San Francisco, CA | Experience required, not acute | Minimum of one (1) year of clinical experience as an NP in the same specialty and setting. |
 
-## Needs acute experience — 111
+## Needs acute experience — 113
 
 Acute or specialty-unit experience, a Level II or higher grade, or years
 of experience. Kept here so every posting is recorded, not to apply to.
 
 | Drive | Role | Employer | Location | Requirements | Evidence |
 |---|---|---|---|---|---|
-| 30-60 | [RN - BHC Adult Psychiatric Services-Inpatient - Per Diem - 8 Hour - Variable Shift](https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Adult-Psychiatric-Services-Inpatient---Per-Diem---8-Hour---Variable-Shift_JR0017918)<br>Per diem · Variable · $76.30–$103.85/hr | John Muir Health | Concord | Experience required, not acute | Nursing - Psychiatry - Required. |
 | 60-90 | [WOUND CARE REGISTERED NURSE](https://recruiting.paylocity.com/recruiting/jobs/Details/4465955)<br>Long-term acute care · $55.00–$65.00/hr | Central Valley Specialty Hospital | Modesto, CA | Experience required, not acute | Age specific experience and/or special training and/or expertise is not required to serve this population. |
 | 60-90 | [WOUND CARE NURSE](https://recruiting.paylocity.com/recruiting/jobs/Details/4465939)<br>Long-term acute care · $30.00–$35.00/hr | Central Valley Specialty Hospital | Modesto, CA | Experience required, not acute | Age specific experience and/or special training and/or expertise is not required to serve this population. |
 | 60-90 | [Emergency Nurse](https://www.commonspirit.careers/job/stockton/emergency-nurse/35300/104481633328)<br>Emergency Services · Full-time | CommonSpirit / Dignity Health | Stockton, CA | Experience required, not acute | Required. |
@@ -175,7 +172,6 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | <30 | [Registered Nurse](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12681) | UCSF Health | San Francisco, CA | Acute care required | MINIMUM REQUIREMENTS: One year of recent adult RN experience (within the past 5 years) in a high-acuity, high volume, inpatient,. |
 | <30 | [Registered Nurse](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12685) | UCSF Health | San Francisco, CA | Acute care required | MINIMUM REQUIREMENTS: One year of recent adult RN experience (within the past 5 years) in a high-acuity, high volume, inpatient, surgical Pre-Op/PACU  |
 | 30-60 | [RN, Day Shift, Per Diem](https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76945)<br>Per diem · Day | Adventist Health | Vallejo, CA | Requirements unclear | For more than 30 years, Adventist Health Vallejo has been helping people of all ages reach their fullest potential. |
-| 30-60 | [Nurse (RN) - Clinical Practice and Operations, Clinical Operations, Full Time, Days](https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/Novato-CA/Nurse--RN----Clinical-Practice-and-Operations--Clinical-Operations--Full-Time--Days_JR102479)<br>Full-time · Days · $62.78–$78.47/hr | MarinHealth | Novato, CA | Experience required, not acute | Minimum of 3 years in a clinical nursing role; |
 | 30-60 | [RN](https://pacs.wd108.myworkdayjobs.com/pacs/job/Tiburon-Hills-Care-Center/RN_JR194146)<br>Skilled nursing · Full-time / Part-time · $55–$65/hr | PACS Group | Tiburon Hills Care Center | Requirements unclear | 2+ years of nursing experience (SNF preferred). |
 | 30-60 | [RN](https://pacs.wd108.myworkdayjobs.com/pacs/job/Tiburon-Hills-Care-Center/RN_JR191101)<br>Skilled nursing · Full-time / Part-time · $55–$65/hr | PACS Group | Tiburon Hills Care Center | Requirements unclear | 2+ years of nursing experience (SNF preferred). |
 | 30-60 | [Team RN, Home Health](https://wd1.myworkdaysite.com/recruiting/sutterhealth/SH/job/Novato/Team-RN--Home-Health_R-150392)<br>Full-time · Days · $67.94–$95.12/hr | Sutter Health | Novato | Experience required, not acute | 2 years recent relevant experience |
@@ -228,12 +224,16 @@ of experience. Kept here so every posting is recorded, not to apply to.
 | 30-60 | [Registered Nurse (Public Health, Behav Health, CC Health Plan, Ambulatory, & Detention Assignments)](https://www.governmentjobs.com/careers/contracosta/jobs/4994598/registered-nurse-public-health-behav-health-cc-health-plan-ambulatory-dete)<br>Health Services - Continuous | Contra Costa County | Martinez | Requirements unclear |  |
 | 30-60 | [Ambulatory Care Nurse (Bilingual Spanish/English Preferred) - Open & Promotional](https://www.governmentjobs.com/careers/sanmateo/jobs/3398393/ambulatory-care-nurse-bilingual-spanish-english-preferred-open-promotional)<br>San Mateo Medical Center | County of San Mateo | San Mateo | Requirements unclear |  |
 | 30-60 | [Perioperative Relief Nurse (Open)](https://www.governmentjobs.com/careers/sanmateo/jobs/5071603/perioperative-relief-nurse-open)<br>San Mateo Medical Center | County of San Mateo | San Mateo | Requirements unclear |  |
+| 30-60 | [RN - BHC Adult Psychiatric Services-Inpatient - Per Diem - 8 Hour - Variable Shift](https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Adult-Psychiatric-Services-Inpatient---Per-Diem---8-Hour---Variable-Shift_JR0017918)<br>Per diem · Variable | John Muir Health | Concord | Requirements unclear |  |
 | 30-60 | [RN - CMC Emergency Services - Full Time - 12 Hour - Nights](https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---CMC-Emergency-Services---Full-Time---12-Hour---Nights---CNA_JR0017830-1)<br>Full-time · Nights | John Muir Health | Concord | Requirements unclear |  |
+| 30-60 | [Nurse (RN) - Clinical Practice and Operations, Clinical Operations, Full Time, Days](https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/Novato-CA/Nurse--RN----Clinical-Practice-and-Operations--Clinical-Operations--Full-Time--Days_JR102479)<br>Full-time · Days | MarinHealth | Novato, CA | Requirements unclear |  |
+| 30-60 | [Public Health Nurse (Senior)](https://www.governmentjobs.com/careers/solanocounty/jobs/5302587/public-health-nurse-senior)<br>Health & Social Services Dept | Solano County | Fairfield | Requirements unclear |  |
 | 60-90 | [Psychiatric Nurse](https://www.governmentjobs.com/careers/sacramento/jobs/981663/psychiatric-nurse)<br>DHHS - Health & Human Services | Sacramento County | Sacramento | Requirements unclear |  |
 | 60-90 | [Senior Public Health Nurse](https://www.governmentjobs.com/careers/sacramento/jobs/3737132/senior-public-health-nurse)<br>County Wide | Sacramento County | Sacramento | Requirements unclear |  |
 | 60-90 | [Supervising Public Health Nurse](https://www.governmentjobs.com/careers/sacramento/jobs/600083/supervising-public-health-nurse)<br>DHHS - Health & Human Services | Sacramento County | Sacramento | Requirements unclear |  |
 | 60-90 | [Supervising Registered Nurse D/CF * Revised](https://www.governmentjobs.com/careers/sacramento/jobs/448883/supervising-registered-nurse-d-cf-revised)<br>DHHS - Health & Human Services | Sacramento County | Sacramento | Requirements unclear |  |
 | 90-120 | [Supervising Public Health Nurse](https://www.governmentjobs.com/careers/montereycounty/jobs/4612576/supervising-public-health-nurse)<br>Health | County of Monterey | Salinas | Requirements unclear |  |
+| 90-120 | [Staff RN- Med Surg](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Staff-RN--Med-Surg_R7071) | Marshall Medical Center | Placerville, CA | Requirements unclear |  |
 | 90-120 | [Staff RN- ICU](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Staff-RN--ICU_R7083) | Marshall Medical Center | Placerville, CA | Requirements unclear |  |
 | 90-120 | [Staff RN - Recovery (PACU)](https://marshallmedical.wd1.myworkdayjobs.com/MMC/job/Placerville-CA/Staff-RN---Recovery--PACU-_R6999) | Marshall Medical Center | Placerville, CA | Requirements unclear |  |
 | <30 | [RN - WCMC Neuro/Trauma ICU - Full Time - 12 Hour - Nights](https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Walnut-Creek/RN---WCMC-Neuro-Trauma-ICU---Full-Time---12-Hour---Nights_JR0018148)<br>Full-time · Nights | John Muir Health | Walnut Creek | Requirements unclear |  |
